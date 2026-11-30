@@ -129,93 +129,97 @@ def generate_vallalar_rows():
 
 
 # ---------------------------------------------------------------------------
-# EXPLANATORY INLINE SVG ILLUSTRATIONS (Crisp on Dark, Light & Print)
+# EXPLANATORY VISUAL DIAGRAMS (Auto-Wrapping Responsive Boxes + Crisp Icons)
 # ---------------------------------------------------------------------------
 
 def svg_act_1_1_krishna_rama_hari():
     return """
-                    <div class="activity-visual-box" style="border-color:rgba(245,158,11,0.4);">
+                    <div class="activity-visual-box" style="border-color:rgba(245,158,11,0.45);">
                         <div class="visual-caption">🎨 பட விளக்கம்: உடல் &amp; இந்திரியங்களின் வழி இயங்கும் கர்மா (Krishna • Rama • Hari Game)</div>
-                        <svg viewBox="0 0 820 190" class="activity-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Krishna Rama Hari Body Karma Diagram">
-                            <rect x="10" y="12" width="185" height="164" rx="14" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="2.2"/>
-                            <text x="102" y="42" text-anchor="middle" font-size="16" font-weight="800" fill="#f59e0b">1. “கிருஷ்ணா”</text>
-                            <text x="102" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">அனைவரும் உட்காரவும்</text>
-                            <circle cx="102" cy="96" r="14" fill="#f59e0b"/>
-                            <path d="M84 128 L102 114 L120 128 L120 150 L84 150 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
-                            <text x="102" y="166" text-anchor="middle" font-size="11" fill="currentColor">காது கேட்டல் + கால் மடக்குதல்</text>
+                        <div class="diag-flow-row">
+                            <div class="diag-box" style="--db-color:#f59e0b; background:rgba(245,158,11,0.10);">
+                                <div class="diag-icon-wrap">
+                                    <svg width="42" height="42" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="14" r="7" fill="#f59e0b"/><path d="M12 32 L24 22 L36 32 L36 42 L12 42 Z" fill="none" stroke="#f59e0b" stroke-width="3.2" stroke-linejoin="round"/></svg>
+                                </div>
+                                <div class="diag-title" style="color:#f59e0b;">1. “கிருஷ்ணா”</div>
+                                <div class="diag-sub"><strong>அனைவரும் உட்காரவும்</strong><br>காது கேட்டல் + கால் மடக்குதல்</div>
+                            </div>
 
-                            <rect x="215" y="12" width="185" height="164" rx="14" fill="rgba(59,130,246,0.12)" stroke="#3b82f6" stroke-width="2.2"/>
-                            <text x="307" y="42" text-anchor="middle" font-size="16" font-weight="800" fill="#3b82f6">2. “ராமா”</text>
-                            <text x="307" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">அனைவரும் நிற்கவும்</text>
-                            <circle cx="307" cy="90" r="13" fill="#3b82f6"/>
-                            <line x1="307" y1="104" x2="307" y2="142" stroke="#3b82f6" stroke-width="3.5"/>
-                            <line x1="289" y1="118" x2="325" y2="118" stroke="#3b82f6" stroke-width="3"/>
-                            <line x1="307" y1="142" x2="293" y2="160" stroke="#3b82f6" stroke-width="3"/>
-                            <line x1="307" y1="142" x2="321" y2="160" stroke="#3b82f6" stroke-width="3"/>
+                            <div class="diag-box" style="--db-color:#3b82f6; background:rgba(59,130,246,0.10);">
+                                <div class="diag-icon-wrap">
+                                    <svg width="42" height="42" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="10" r="6" fill="#3b82f6"/><line x1="24" y1="17" x2="24" y2="34" stroke="#3b82f6" stroke-width="3.5"/><line x1="12" y1="24" x2="36" y2="24" stroke="#3b82f6" stroke-width="3"/><line x1="24" y1="34" x2="15" y2="44" stroke="#3b82f6" stroke-width="3"/><line x1="24" y1="34" x2="33" y2="44" stroke="#3b82f6" stroke-width="3"/></svg>
+                                </div>
+                                <div class="diag-title" style="color:#3b82f6;">2. “ராமா”</div>
+                                <div class="diag-sub"><strong>அனைவரும் நிற்கவும்</strong><br>உடல் சமநிலை + எழுந்து நிற்றல்</div>
+                            </div>
 
-                            <rect x="420" y="12" width="195" height="164" rx="14" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="2.2"/>
-                            <text x="517" y="42" text-anchor="middle" font-size="16" font-weight="800" fill="#10b981">3. “ஹரி”</text>
-                            <text x="517" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">இருவர் எதிரெதிர் நமஸ்தே</text>
-                            <circle cx="485" cy="96" r="12" fill="#10b981"/>
-                            <circle cx="550" cy="96" r="12" fill="#10b981"/>
-                            <path d="M485 110 L506 122 L506 112" fill="none" stroke="#10b981" stroke-width="3"/>
-                            <path d="M550 110 L529 122 L529 112" fill="none" stroke="#10b981" stroke-width="3"/>
-                            <text x="517" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#10b981">🙏 கரம் கூப்பி வணக்கம்</text>
-                            <text x="517" y="166" text-anchor="middle" font-size="11" fill="currentColor">தவறு செய்தால் Out (கடைசி 2 வரை)</text>
+                            <div class="diag-box" style="--db-color:#10b981; background:rgba(16,185,129,0.10);">
+                                <div class="diag-icon-wrap">
+                                    <svg width="48" height="42" viewBox="0 0 56 48" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="14" r="6" fill="#10b981"/><circle cx="40" cy="14" r="6" fill="#10b981"/><path d="M16 21 L25 29 L25 22" fill="none" stroke="#10b981" stroke-width="3"/><path d="M40 21 L31 29 L31 22" fill="none" stroke="#10b981" stroke-width="3"/></svg>
+                                </div>
+                                <div class="diag-title" style="color:#10b981;">3. “ஹரி”</div>
+                                <div class="diag-sub"><strong>இருவர் எதிரெதிர் நமஸ்தே</strong><br>🙏 தவறு செய்தால் Out (கடைசி 2 வரை)</div>
+                            </div>
 
-                            <path d="M622 94 L644 94" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrowAmber)"/>
-                            <rect x="650" y="12" width="160" height="164" rx="14" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="2.5"/>
-                            <text x="730" y="48" text-anchor="middle" font-size="14" font-weight="800" fill="#f59e0b">உடல் கர்மா</text>
-                            <text x="730" y="74" text-anchor="middle" font-size="12" fill="currentColor">👂 காது கேட்டல்</text>
-                            <text x="730" y="98" text-anchor="middle" font-size="12" fill="currentColor">👀 கண் பார்த்தல்</text>
-                            <text x="730" y="122" text-anchor="middle" font-size="12" fill="currentColor">🙌 கை நமஸ்தே</text>
-                            <text x="730" y="146" text-anchor="middle" font-size="12" fill="currentColor">🦵 கால் நிற்றல்</text>
-                            <text x="730" y="167" text-anchor="middle" font-size="11" font-weight="700" fill="#f59e0b">= இந்திரியச் செயல்!</text>
-                            <defs>
-                                <marker id="arrowAmber" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#f59e0b"/></marker>
-                            </defs>
-                        </svg>
+                            <div class="diag-arrow">➔</div>
+
+                            <div class="diag-box" style="--db-color:#f59e0b; background:rgba(245,158,11,0.16); border-width:2.5px;">
+                                <div class="diag-title" style="color:#f59e0b;">உடல் கர்மா (இந்திரியம்)</div>
+                                <div class="diag-sub" style="text-align:left; line-height:1.55;">
+                                    👂 காது கேட்டல்<br>
+                                    👀 கண் பார்த்தல்<br>
+                                    🙌 கை நமஸ்தே<br>
+                                    🦵 கால் நிற்றல் / அமர்தல்
+                                </div>
+                            </div>
+                        </div>
                     </div>"""
 
 
 def svg_act_1_2_mind_courtroom():
     return """
-                    <div class="activity-visual-box" style="border-color:rgba(139,92,246,0.4);">
+                    <div class="activity-visual-box" style="border-color:rgba(139,92,246,0.45);">
                         <div class="visual-caption">🎨 பட விளக்கம்: உடல் அசையாவிட்டாலும் மனம் இயங்குகிறது — செயலல்ல, மன நோக்கமே (Intention) தீர்ப்பளிக்கிறது!</div>
-                        <svg viewBox="0 0 820 220" class="activity-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mind Silence and Courtroom Intention Comparison">
-                            <rect x="10" y="12" width="220" height="196" rx="14" fill="rgba(139,92,246,0.12)" stroke="#8b5cf6" stroke-width="2.2"/>
-                            <text x="120" y="38" text-anchor="middle" font-size="14" font-weight="800" fill="#8b5cf6">1 நிமிட நிமிர்ந்த மௌனம்</text>
-                            <circle cx="120" cy="78" r="18" fill="none" stroke="#8b5cf6" stroke-width="2.5"/>
-                            <text x="120" y="83" text-anchor="middle" font-size="15">🧘</text>
-                            <text x="120" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">உடல்: அசைவின்றி அமர்ந்தது</text>
-                            <text x="120" y="134" text-anchor="middle" font-size="11.5" fill="#ef4444" font-weight="700">பங்கேற்பாளர் பதில்: “செயலில்லை”</text>
-                            <rect x="24" y="148" width="192" height="46" rx="8" fill="rgba(16,185,129,0.16)" stroke="#10b981" stroke-width="1.5"/>
-                            <text x="120" y="167" text-anchor="middle" font-size="11.5" font-weight="800" fill="#10b981">உண்மை: மனம் 100 எண்ணங்கள்</text>
-                            <text x="120" y="185" text-anchor="middle" font-size="11" fill="currentColor">ஓடியது! மனச் செயலே முதன்மை!</text>
+                        <div class="diag-split-2">
+                            <div class="diag-box" style="--db-color:#8b5cf6; background:rgba(139,92,246,0.10);">
+                                <div class="diag-emoji">🧘</div>
+                                <div class="diag-title" style="color:#8b5cf6;">1 நிமிட நிமிர்ந்த மௌனம்</div>
+                                <div class="diag-sub" style="margin-bottom:8px;">
+                                    உடல்: அசைவின்றி அமர்ந்தது<br>
+                                    <strong style="color:#ef4444;">பங்கேற்பாளர் பதில்: “செயலில்லை”</strong>
+                                </div>
+                                <div class="diag-inner-pill" style="border-color:#10b981; background:rgba(16,185,129,0.14);">
+                                    <strong style="color:#10b981;">உண்மை: மனம் 100 எண்ணங்கள் ஓடியது!</strong><br>
+                                    உடலை விட <strong>மனச் செயலே முதன்மை!</strong>
+                                </div>
+                            </div>
 
-                            <rect x="250" y="12" width="560" height="196" rx="14" fill="rgba(59,130,246,0.06)" stroke="#64748b" stroke-width="1.8"/>
-                            <text x="530" y="36" text-anchor="middle" font-size="14" font-weight="800" fill="#f59e0b">⚖️ நீதிமன்ற ஒப்பீடு: ஒரே செயல் — இரு வேறு மன நோக்கம்!</text>
-
-                            <rect x="266" y="50" width="256" height="70" rx="10" fill="rgba(239,68,68,0.12)" stroke="#ef4444" stroke-width="1.8"/>
-                            <text x="394" y="70" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ef4444">🧠 சதித் திட்டமிட்டவர் (Planner)</text>
-                            <text x="394" y="88" text-anchor="middle" font-size="11" fill="currentColor">செயல்: மனதால் கொலைத் திட்டம்</text>
-                            <text x="394" y="106" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ef4444">விளைவு: ☠️ தூக்குத் தண்டனை!</text>
-
-                            <rect x="538" y="50" width="256" height="70" rx="10" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="1.8"/>
-                            <text x="666" y="70" text-anchor="middle" font-size="12.5" font-weight="800" fill="#10b981">⚖️ நீதிபதி (Judge)</text>
-                            <text x="666" y="88" text-anchor="middle" font-size="11" fill="currentColor">செயல்: மனதால் மரணத் தீர்ப்பு</text>
-                            <text x="666" y="106" text-anchor="middle" font-size="11.5" font-weight="800" fill="#10b981">விளைவு: 🌟 பதவி உயர்வு (Promotion)!</text>
-
-                            <rect x="266" y="128" width="256" height="70" rx="10" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="1.8"/>
-                            <text x="394" y="148" text-anchor="middle" font-size="12.5" font-weight="800" fill="#f59e0b">🔫 கொலையாளி (Killer)</text>
-                            <text x="394" y="166" text-anchor="middle" font-size="11" fill="currentColor">செயல்: உடலால் உயிர் பறித்தல்</text>
-                            <text x="394" y="184" text-anchor="middle" font-size="11.5" font-weight="800" fill="#f59e0b">விளைவு: 🔒 5 ஆண்டு சிறை!</text>
-
-                            <rect x="538" y="128" width="256" height="70" rx="10" fill="rgba(6,182,212,0.12)" stroke="#06b6d4" stroke-width="1.8"/>
-                            <text x="666" y="148" text-anchor="middle" font-size="12.5" font-weight="800" fill="#06b6d4">👮 காவலர் (Policeman)</text>
-                            <text x="666" y="166" text-anchor="middle" font-size="11" fill="currentColor">செயல்: உடலால் தூக்கிலிடல்</text>
-                            <text x="666" y="184" text-anchor="middle" font-size="11.5" font-weight="800" fill="#06b6d4">விளைவு: 💰 ஊதிய உயர்வு (Increment)!</text>
-                        </svg>
+                            <div class="diag-box" style="--db-color:#64748b; background:rgba(59,130,246,0.06);">
+                                <div class="diag-title" style="color:#f59e0b; margin-bottom:10px;">⚖️ நீதிமன்ற ஒப்பீடு: ஒரே செயல் — இரு வேறு மன நோக்கம்!</div>
+                                <div class="diag-grid-2">
+                                    <div class="diag-subbox" style="--db-color:#ef4444; background:rgba(239,68,68,0.10);">
+                                        <strong style="color:#ef4444;">🧠 சதித் திட்டமிட்டவர் (Planner)</strong>
+                                        <span>செயல்: மனதால் கொலைத் திட்டம்</span>
+                                        <strong style="color:#ef4444;">☠️ விளைவு: தூக்குத் தண்டனை!</strong>
+                                    </div>
+                                    <div class="diag-subbox" style="--db-color:#10b981; background:rgba(16,185,129,0.10);">
+                                        <strong style="color:#10b981;">⚖️ நீதிபதி (Judge)</strong>
+                                        <span>செயல்: மனதால் மரணத் தீர்ப்பு</span>
+                                        <strong style="color:#10b981;">🌟 விளைவு: பதவி உயர்வு!</strong>
+                                    </div>
+                                    <div class="diag-subbox" style="--db-color:#f59e0b; background:rgba(245,158,11,0.10);">
+                                        <strong style="color:#f59e0b;">🔫 கொலையாளி (Killer)</strong>
+                                        <span>செயல்: உடலால் உயிர் பறித்தல்</span>
+                                        <strong style="color:#f59e0b;">🔒 விளைவு: 5 ஆண்டு சிறை!</strong>
+                                    </div>
+                                    <div class="diag-subbox" style="--db-color:#06b6d4; background:rgba(6,182,212,0.10);">
+                                        <strong style="color:#06b6d4;">👮 காவலர் (Policeman)</strong>
+                                        <span>செயல்: உடலால் தூக்கிலிடல்</span>
+                                        <strong style="color:#06b6d4;">💰 விளைவு: ஊதிய உயர்வு!</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>"""
 
 
@@ -223,114 +227,98 @@ def svg_shad_karma_flow():
     return """
                     <div class="activity-visual-box" style="border-color:rgba(16,185,129,0.45);">
                         <div class="visual-caption">🗺️ ஷட் கருமப் பாய்வுப் படம் (Shad Karma Flow): 2 தூண்கள் வழி இறுதி இலக்கான ‘நிஷ்காம்யம்’ நோக்கிய பயணம்</div>
-                        <svg viewBox="0 0 860 270" class="activity-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shad Karma Grouping Flow Diagram">
-                            <defs>
-                                <marker id="arrFlow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#8b5cf6"/></marker>
-                            </defs>
-                            <!-- Group 1 -->
-                            <rect x="12" y="14" width="355" height="114" rx="14" fill="rgba(16,185,129,0.1)" stroke="#10b981" stroke-width="2.4"/>
-                            <text x="189" y="36" text-anchor="middle" font-size="13.5" font-weight="800" fill="#10b981">தொகுப்பு 1: வாழ்வியல் ஒழுங்கு &amp; வளர்ச்சி கர்மாக்கள்</text>
-                            <text x="189" y="52" text-anchor="middle" font-size="10.5" fill="currentColor">(Dharmic Life-Journey &amp; Aspiration Karmas)</text>
-                            <rect x="24" y="64" width="104" height="54" rx="8" fill="rgba(16,185,129,0.18)" stroke="#10b981"/>
-                            <text x="76" y="83" text-anchor="middle" font-size="11.5" font-weight="800" fill="#10b981">1. நித்யம்</text>
-                            <text x="76" y="100" text-anchor="middle" font-size="9.5" fill="currentColor">தினசரி பஞ்ச யக்ஞம்</text>
-                            <text x="76" y="112" text-anchor="middle" font-size="9.5" fill="currentColor">பிரார்த்தனை, தூய்மை</text>
+                        <div class="diag-shad-flow">
+                            <div class="diag-shad-left">
+                                <!-- Group 1 -->
+                                <div class="diag-box" style="--db-color:#10b981; background:rgba(16,185,129,0.08); text-align:center;">
+                                    <div class="diag-title" style="color:#10b981;">தொகுப்பு 1: வாழ்வியல் ஒழுங்கு &amp; வளர்ச்சி கர்மாக்கள்</div>
+                                    <div class="diag-sub" style="margin-bottom:8px;">(Dharmic Life-Journey &amp; Aspiration Karmas)</div>
+                                    <div class="diag-grid-3">
+                                        <div class="diag-subbox" style="--db-color:#10b981; background:rgba(16,185,129,0.14);">
+                                            <strong style="color:#10b981;">1. நித்யம்</strong>
+                                            <span>தினசரி பஞ்ச யக்ஞம், பிரார்த்தனை, தூய்மை</span>
+                                        </div>
+                                        <div class="diag-subbox" style="--db-color:#3b82f6; background:rgba(59,130,246,0.14);">
+                                            <strong style="color:#3b82f6;">2. நைமித்திகம்</strong>
+                                            <span>16 சம்ஸ்காரங்கள், திதி, விரதம், விழா</span>
+                                        </div>
+                                        <div class="diag-subbox" style="--db-color:#f59e0b; background:rgba(245,158,11,0.14);">
+                                            <strong style="color:#f59e0b;">3. காம்யம்</strong>
+                                            <span>தர்ம ஆசை, கல்வி, நேர்த்திக்கடன்</span>
+                                        </div>
+                                    </div>
+                                </div>
 
-                            <rect x="137" y="64" width="104" height="54" rx="8" fill="rgba(59,130,246,0.18)" stroke="#3b82f6"/>
-                            <text x="189" y="83" text-anchor="middle" font-size="11.5" font-weight="800" fill="#3b82f6">2. நைமித்திகம்</text>
-                            <text x="189" y="100" text-anchor="middle" font-size="9.5" fill="currentColor">16 சம்ஸ்காரங்கள்</text>
-                            <text x="189" y="112" text-anchor="middle" font-size="9.5" fill="currentColor">திதி, விரதம், விழா</text>
+                                <!-- Group 2 -->
+                                <div class="diag-box" style="--db-color:#ef4444; background:rgba(239,68,68,0.08); text-align:center;">
+                                    <div class="diag-title" style="color:#ef4444;">தொகுப்பு 2: எச்சரிக்கை &amp; மனத்தூய்மைக் கர்மாக்கள்</div>
+                                    <div class="diag-sub" style="margin-bottom:8px;">(Guardrail &amp; Course-Correction Karmas)</div>
+                                    <div class="diag-grid-2">
+                                        <div class="diag-subbox" style="--db-color:#ef4444; background:rgba(239,68,68,0.14);">
+                                            <strong style="color:#ef4444;">4. நிஷித்தம் (வேலி)</strong>
+                                            <span>வள்ளலார் 44 பாவம் விலக்கல் — பொய், வன்முறை, லஞ்சம் தவிர்</span>
+                                        </div>
+                                        <div class="diag-subbox" style="--db-color:#06b6d4; background:rgba(6,182,212,0.14);">
+                                            <strong style="color:#06b6d4;">5. பிராயச்சித்தம் (மருந்து)</strong>
+                                            <span>தவறு உணர்ந்து மரம் நடுதல், அன்னதானம், விரதம், மன்னிப்பு</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                            <rect x="250" y="64" width="104" height="54" rx="8" fill="rgba(245,158,11,0.18)" stroke="#f59e0b"/>
-                            <text x="302" y="83" text-anchor="middle" font-size="11.5" font-weight="800" fill="#f59e0b">3. காம்யம்</text>
-                            <text x="302" y="100" text-anchor="middle" font-size="9.5" fill="currentColor">தர்ம ஆசை, கல்வி</text>
-                            <text x="302" y="112" text-anchor="middle" font-size="9.5" fill="currentColor">நேர்த்திக்கடன்</text>
+                            <div class="diag-shad-mid">
+                                <div class="diag-pill-arrow">தூய நோக்கம் ➔</div>
+                            </div>
 
-                            <!-- Group 2 -->
-                            <rect x="12" y="142" width="355" height="114" rx="14" fill="rgba(239,68,68,0.09)" stroke="#ef4444" stroke-width="2.4"/>
-                            <text x="189" y="164" text-anchor="middle" font-size="13.5" font-weight="800" fill="#ef4444">தொகுப்பு 2: எச்சரிக்கை &amp; மனத்தூய்மைக் கர்மாக்கள்</text>
-                            <text x="189" y="180" text-anchor="middle" font-size="10.5" fill="currentColor">(Guardrail &amp; Course-Correction Karmas)</text>
-                            <rect x="28" y="192" width="152" height="54" rx="8" fill="rgba(239,68,68,0.16)" stroke="#ef4444"/>
-                            <text x="104" y="211" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ef4444">4. நிஷித்தம் (வேலி)</text>
-                            <text x="104" y="227" text-anchor="middle" font-size="9.5" fill="currentColor">வள்ளலார் 44 பாவம் விலக்கல்</text>
-                            <text x="104" y="239" text-anchor="middle" font-size="9.5" fill="currentColor">பொய், வன்முறை, லஞ்சம் தவிர்</text>
-
-                            <rect x="195" y="192" width="156" height="54" rx="8" fill="rgba(6,182,212,0.16)" stroke="#06b6d4"/>
-                            <text x="273" y="211" text-anchor="middle" font-size="11.5" font-weight="800" fill="#06b6d4">5. பிராயச்சித்தம் (மருந்து)</text>
-                            <text x="273" y="227" text-anchor="middle" font-size="9.5" fill="currentColor">தவறு உணர்ந்து மரம் நடுதல்</text>
-                            <text x="273" y="239" text-anchor="middle" font-size="9.5" fill="currentColor">அன்னதானம், விரதம், மன்னிப்பு</text>
-
-                            <!-- Converging Arrows -->
-                            <path d="M368 72 L462 124" stroke="#8b5cf6" stroke-width="3" marker-end="url(#arrFlow)"/>
-                            <path d="M368 198 L462 146" stroke="#8b5cf6" stroke-width="3" marker-end="url(#arrFlow)"/>
-                            <rect x="380" y="120" width="76" height="28" rx="14" fill="#8b5cf6"/>
-                            <text x="418" y="138" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">தூய நோக்கம்</text>
-
-                            <!-- Final Destination -->
-                            <rect x="470" y="34" width="376" height="202" rx="18" fill="rgba(139,92,246,0.16)" stroke="#8b5cf6" stroke-width="3"/>
-                            <text x="658" y="68" text-anchor="middle" font-size="13" font-weight="800" fill="#8b5cf6">🏆 இறுதி இலக்கு (FINAL DESTINATION)</text>
-                            <text x="658" y="96" text-anchor="middle" font-size="20" font-weight="900" fill="#f59e0b">6. நிஷ்காம்ய கர்மா</text>
-                            <text x="658" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">Nishkamya Karma Yoga • பலன் பாராத சேவை</text>
-                            <line x1="500" y1="132" x2="816" y2="132" stroke="rgba(139,92,246,0.4)" stroke-width="1.5"/>
-                            <text x="658" y="154" text-anchor="middle" font-size="11.5" fill="currentColor">✔ “நான் செய்தேன்” என்ற அகந்தை இன்றி 100% செயல்</text>
-                            <text x="658" y="176" text-anchor="middle" font-size="11.5" fill="currentColor">✔ பலனை ஈஸ்வரனிடம் சமர்ப்பணம் (ஈஸ்வரார்ப்பணம்)</text>
-                            <text x="658" y="198" text-anchor="middle" font-size="11.5" fill="currentColor">✔ எ.கா: குளம் வெட்டல், ஏழைக்கு உணவு, சூழலியல் காத்தல்</text>
-                            <text x="658" y="220" text-anchor="middle" font-size="11.5" font-weight="800" fill="#10b981">🕊️ விளைவு: மன அமைதி &amp; கர்ம பந்த விடுதலை!</text>
-                        </svg>
+                            <div class="diag-box diag-shad-dest" style="--db-color:#8b5cf6; background:rgba(139,92,246,0.15); border-width:2.8px;">
+                                <div style="font-size:0.84rem; font-weight:800; color:#8b5cf6;">🏆 இறுதி இலக்கு (FINAL DESTINATION)</div>
+                                <div style="font-size:1.38rem; font-weight:900; color:#f59e0b; margin:4px 0;">6. நிஷ்காம்ய கர்மா</div>
+                                <div style="font-size:0.84rem; font-weight:700; margin-bottom:10px; padding-bottom:8px; border-bottom:1px solid rgba(139,92,246,0.35);">
+                                    Nishkamya Karma Yoga • பலன் பாராத சேவை
+                                </div>
+                                <div class="diag-sub" style="text-align:left; line-height:1.65;">
+                                    ✔ “நான் செய்தேன்” என்ற அகந்தை இன்றி 100% செயல்<br>
+                                    ✔ பலனை ஈஸ்வரனிடம் சமர்ப்பணம் (ஈஸ்வரார்ப்பணம்)<br>
+                                    ✔ எ.கா: குளம் வெட்டல், ஏழைக்கு உணவு, சூழலியல் காத்தல்<br>
+                                    <strong style="color:#10b981; display:block; margin-top:6px;">🕊️ விளைவு: மன அமைதி &amp; கர்ம பந்த விடுதலை!</strong>
+                                </div>
+                            </div>
+                        </div>
                     </div>"""
 
 
 def svg_yagnam_visual(title, color, boxes):
-    # Clean 3-or-4 step inline SVG banner for Yagnam activities
-    n = len(boxes)
-    w = 780 // n
-    parts = [f'<div class="activity-visual-box" style="border-color:{color};"><div class="visual-caption">{title}</div><svg viewBox="0 0 820 120" class="activity-svg" xmlns="http://www.w3.org/2000/svg">']
-    for i, (icon, head, sub) in enumerate(boxes):
-        x = 14 + i * (w + 10)
-        parts.append(f'<rect x="{x}" y="12" width="{w}" height="96" rx="12" fill="rgba(148,163,184,0.08)" stroke="{color}" stroke-width="2"/>')
-        parts.append(f'<text x="{x + w/2}" y="40" text-anchor="middle" font-size="22">{icon}</text>')
-        parts.append(f'<text x="{x + w/2}" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="{color}">{head}</text>')
-        parts.append(f'<text x="{x + w/2}" y="88" text-anchor="middle" font-size="10.5" fill="currentColor">{sub}</text>')
-    parts.append('</svg></div>')
+    parts = [f'<div class="activity-visual-box" style="border-color:{color};"><div class="visual-caption">{title}</div><div class="diag-auto-grid" style="grid-template-columns:repeat({len(boxes)}, 1fr);">']
+    for icon, head, sub in boxes:
+        parts.append(f"""
+                            <div class="diag-box" style="--db-color:{color}; background:rgba(148,163,184,0.08);">
+                                <div class="diag-emoji">{icon}</div>
+                                <div class="diag-title" style="color:{color};">{head}</div>
+                                <div class="diag-sub">{sub}</div>
+                            </div>""")
+    parts.append('</div></div>')
     return "".join(parts)
 
 
 def svg_samskaras_lifecycle():
-    return """
+    steps = [
+        ("🤰", "1–3 கர்ப்ப காலம்", "கர்ப்பாதானம் முதல் சீமந்தம் (வளைகாப்பு)", "#3b82f6"),
+        ("👶", "4–9 குழந்தைப் பருவம்", "நாமகரணம், அன்னம், முடி, காது குத்துதல்", "#10b981"),
+        ("📚", "10–14 கல்வி &amp; குருகுலம்", "வித்யாரம்பம், உபநயனம், வேதம், சமாவர்த்தனம்", "#f59e0b"),
+        ("💍", "15 இல்லறம்", "விவாஹம் (திருமணம்) — அக்னி சாட்சி பந்தம்", "#8b5cf6"),
+        ("🕉️", "16 இறுதிப் பயணம்", "அந்த்யேஷ்டி — ஆன்ம சாந்தி சடங்கு", "#06b6d4"),
+    ]
+    cards = "".join(
+        f'<div class="diag-box" style="--db-color:{c}; background:rgba(148,163,184,0.08);">'
+        f'<div class="diag-emoji">{ico}</div>'
+        f'<div class="diag-title" style="color:{c};">{h}</div>'
+        f'<div class="diag-sub">{s}</div></div>'
+        for ico, h, s, c in steps
+    )
+    return f"""
                     <div class="activity-visual-box" style="border-color:rgba(59,130,246,0.45);">
                         <div class="visual-caption">🎨 பட விளக்கம்: பிறப்பிற்கு முன் முதல் இறுதி யாத்திரை வரை 16 ஷோடச சம்ஸ்காரப் படிக்கட்டுகள்</div>
-                        <svg viewBox="0 0 820 140" class="activity-svg" xmlns="http://www.w3.org/2000/svg">
-                            <line x1="60" y1="68" x2="760" y2="68" stroke="#3b82f6" stroke-width="4" stroke-dasharray="6,4"/>
-                            <rect x="14" y="20" width="146" height="96" rx="12" fill="rgba(59,130,246,0.14)" stroke="#3b82f6" stroke-width="2"/>
-                            <text x="87" y="46" text-anchor="middle" font-size="18">🤰</text>
-                            <text x="87" y="68" text-anchor="middle" font-size="11.5" font-weight="800" fill="#3b82f6">1–3 கர்ப்ப காலம்</text>
-                            <text x="87" y="88" text-anchor="middle" font-size="10" fill="currentColor">கர்ப்பாதானம் முதல்</text>
-                            <text x="87" y="102" text-anchor="middle" font-size="10" fill="currentColor">சீமந்தம் (வளைகாப்பு)</text>
-
-                            <rect x="176" y="20" width="146" height="96" rx="12" fill="rgba(16,185,129,0.14)" stroke="#10b981" stroke-width="2"/>
-                            <text x="249" y="46" text-anchor="middle" font-size="18">👶</text>
-                            <text x="249" y="68" text-anchor="middle" font-size="11.5" font-weight="800" fill="#10b981">4–9 குழந்தைப் பருவம்</text>
-                            <text x="249" y="88" text-anchor="middle" font-size="10" fill="currentColor">நாமகரணம், அன்னம்,</text>
-                            <text x="249" y="102" text-anchor="middle" font-size="10" fill="currentColor">முடி, காது குத்துதல்</text>
-
-                            <rect x="338" y="20" width="146" height="96" rx="12" fill="rgba(245,158,11,0.14)" stroke="#f59e0b" stroke-width="2"/>
-                            <text x="411" y="46" text-anchor="middle" font-size="18">📚</text>
-                            <text x="411" y="68" text-anchor="middle" font-size="11.5" font-weight="800" fill="#f59e0b">10–14 கல்வி &amp; குருகுலம்</text>
-                            <text x="411" y="88" text-anchor="middle" font-size="10" fill="currentColor">வித்யாரம்பம், உபநயனம்,</text>
-                            <text x="411" y="102" text-anchor="middle" font-size="10" fill="currentColor">வேதம், சமாவர்த்தனம்</text>
-
-                            <rect x="500" y="20" width="146" height="96" rx="12" fill="rgba(139,92,246,0.14)" stroke="#8b5cf6" stroke-width="2"/>
-                            <text x="573" y="46" text-anchor="middle" font-size="18">💍</text>
-                            <text x="573" y="68" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8b5cf6">15 இல்லறம்</text>
-                            <text x="573" y="88" text-anchor="middle" font-size="10" fill="currentColor">விவாஹம் (திருமணம்)</text>
-                            <text x="573" y="102" text-anchor="middle" font-size="10" fill="currentColor">அக்னி சாட்சி பந்தம்</text>
-
-                            <rect x="662" y="20" width="144" height="96" rx="12" fill="rgba(6,182,212,0.14)" stroke="#06b6d4" stroke-width="2"/>
-                            <text x="734" y="46" text-anchor="middle" font-size="18">🕉️</text>
-                            <text x="734" y="68" text-anchor="middle" font-size="11.5" font-weight="800" fill="#06b6d4">16 இறுதிப் பயணம்</text>
-                            <text x="734" y="88" text-anchor="middle" font-size="10" fill="currentColor">அந்த்யேஷ்டி</text>
-                            <text x="734" y="102" text-anchor="middle" font-size="10" fill="currentColor">ஆன்ம சாந்தி சடங்கு</text>
-                        </svg>
+                        <div class="diag-auto-grid" style="grid-template-columns:repeat(5, 1fr);">{cards}</div>
                     </div>"""
 
 
@@ -338,27 +326,26 @@ def svg_kamya_filter():
     return """
                     <div class="activity-visual-box" style="border-color:rgba(245,158,11,0.45);">
                         <div class="visual-caption">🎨 பட விளக்கம்: காம்ய கர்ம தர்ம வடிப்பான் — ஆசையை அறவழியில் பரிசோதித்து இறையருளால் உயர்த்துதல்</div>
-                        <svg viewBox="0 0 820 130" class="activity-svg" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="14" y="22" width="180" height="86" rx="12" fill="rgba(245,158,11,0.14)" stroke="#f59e0b" stroke-width="2"/>
-                            <text x="104" y="50" text-anchor="middle" font-size="13" font-weight="800" fill="#f59e0b">🎯 தனிப்பட்ட விருப்பம்</text>
-                            <text x="104" y="72" text-anchor="middle" font-size="11" fill="currentColor">கல்வி, வேலை, வீடு,</text>
-                            <text x="104" y="90" text-anchor="middle" font-size="11" fill="currentColor">நல்ல ஆரோக்கியம்</text>
-
-                            <text x="218" y="72" text-anchor="middle" font-size="22" fill="#f59e0b">➔</text>
-
-                            <rect x="240" y="14" width="290" height="102" rx="12" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="2.2"/>
-                            <text x="385" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="#10b981">🔍 3 தர்ம வடிப்பான்கள் (Dharma Filter)</text>
-                            <text x="385" y="60" text-anchor="middle" font-size="11" fill="currentColor">1. நேர்மையான உழைப்பா? (Honest Effort)</text>
-                            <text x="385" y="80" text-anchor="middle" font-size="11" fill="currentColor">2. பிறருக்குத் தீங்கில்லையா? (No Harm)</text>
-                            <text x="385" y="100" text-anchor="middle" font-size="11" fill="currentColor">3. நிறைவேறினால் தானம் உண்டா? (Sharing)</text>
-
-                            <text x="554" y="72" text-anchor="middle" font-size="22" fill="#8b5cf6">➔</text>
-
-                            <rect x="576" y="22" width="230" height="86" rx="12" fill="rgba(139,92,246,0.14)" stroke="#8b5cf6" stroke-width="2"/>
-                            <text x="691" y="50" text-anchor="middle" font-size="13" font-weight="800" fill="#8b5cf6">✨ தர்ம காம்யம் + நன்றி</text>
-                            <text x="691" y="72" text-anchor="middle" font-size="11" fill="currentColor">தன்னம்பிக்கை வளர்ச்சி &amp;</text>
-                            <text x="691" y="90" text-anchor="middle" font-size="11" fill="currentColor">அன்னதானம் / பகிர்வு</text>
-                        </svg>
+                        <div class="diag-flow-row">
+                            <div class="diag-box" style="--db-color:#f59e0b; background:rgba(245,158,11,0.12);">
+                                <div class="diag-title" style="color:#f59e0b;">🎯 தனிப்பட்ட விருப்பம்</div>
+                                <div class="diag-sub">கல்வி, வேலை, வீடு, நல்ல ஆரோக்கியம்</div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#10b981; background:rgba(16,185,129,0.12); flex:1.4;">
+                                <div class="diag-title" style="color:#10b981;">🔍 3 தர்ம வடிப்பான்கள் (Dharma Filter)</div>
+                                <div class="diag-sub" style="text-align:left;">
+                                    1. நேர்மையான உழைப்பா? (Honest Effort)<br>
+                                    2. பிறருக்குத் தீங்கில்லையா? (No Harm)<br>
+                                    3. நிறைவேறினால் தானம் உண்டா? (Sharing)
+                                </div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#8b5cf6; background:rgba(139,92,246,0.12);">
+                                <div class="diag-title" style="color:#8b5cf6;">✨ தர்ம காம்யம் + நன்றி</div>
+                                <div class="diag-sub">தன்னம்பிக்கை வளர்ச்சி &amp; அன்னதானம் / பகிர்வு</div>
+                            </div>
+                        </div>
                     </div>"""
 
 
@@ -366,26 +353,22 @@ def svg_vallalar_prayaschitta():
     return """
                     <div class="activity-visual-box" style="border-color:rgba(239,68,68,0.45);">
                         <div class="visual-caption">🎨 பட விளக்கம்: வள்ளலாரின் 44 பாவக் கண்ணாடி ➔ மன வருத்தம் ➔ ஆக்கபூர்வ பசுமை &amp; தர்மப் பிராயச்சித்தம்</div>
-                        <svg viewBox="0 0 820 130" class="activity-svg" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="14" y="18" width="236" height="94" rx="12" fill="rgba(239,68,68,0.12)" stroke="#ef4444" stroke-width="2.2"/>
-                            <text x="132" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#ef4444">🪞 வள்ளலார் கண்ணாடி (நிஷித்தம்)</text>
-                            <text x="132" y="66" text-anchor="middle" font-size="11" fill="currentColor">44 மனுமுறைப் பாவங்களை</text>
-                            <text x="132" y="84" text-anchor="middle" font-size="11" fill="currentColor">மனதில் சோதித்து விலக்குதல்</text>
-
-                            <text x="272" y="70" text-anchor="middle" font-size="22" fill="#f59e0b">➔</text>
-
-                            <rect x="294" y="18" width="220" height="94" rx="12" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="2.2"/>
-                            <text x="404" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#f59e0b">💔 உள்ளூர உணர்தல்</text>
-                            <text x="404" y="66" text-anchor="middle" font-size="11" fill="currentColor">“தெரிந்தோ தெரியாமலோ செய்த</text>
-                            <text x="404" y="84" text-anchor="middle" font-size="11" fill="currentColor">தவறுக்கு மன்னிப்பு வேண்டுகிறேன்”</text>
-
-                            <text x="536" y="70" text-anchor="middle" font-size="22" fill="#06b6d4">➔</text>
-
-                            <rect x="558" y="18" width="248" height="94" rx="12" fill="rgba(6,182,212,0.14)" stroke="#06b6d4" stroke-width="2.2"/>
-                            <text x="682" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#06b6d4">🌱 ஆக்கபூர்வ பிராயச்சித்தம்</text>
-                            <text x="682" y="66" text-anchor="middle" font-size="11" fill="currentColor">மரம் நடுதல் • குளம் வெட்டுதல்</text>
-                            <text x="682" y="84" text-anchor="middle" font-size="11" fill="currentColor">பசித்தோர்க்கு உணவு • தானம்</text>
-                        </svg>
+                        <div class="diag-flow-row">
+                            <div class="diag-box" style="--db-color:#ef4444; background:rgba(239,68,68,0.12);">
+                                <div class="diag-title" style="color:#ef4444;">🪞 வள்ளலார் கண்ணாடி (நிஷித்தம்)</div>
+                                <div class="diag-sub">44 மனுமுறைப் பாவங்களை மனதில் சோதித்து விலக்குதல்</div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#f59e0b; background:rgba(245,158,11,0.12);">
+                                <div class="diag-title" style="color:#f59e0b;">💔 உள்ளூர உணர்தல்</div>
+                                <div class="diag-sub">“தெரிந்தோ தெரியாமலோ செய்த தவறுக்கு மன்னிப்பு வேண்டுகிறேன்”</div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#06b6d4; background:rgba(6,182,212,0.12);">
+                                <div class="diag-title" style="color:#06b6d4;">🌱 ஆக்கபூர்வ பிராயச்சித்தம்</div>
+                                <div class="diag-sub">மரம் நடுதல் • குளம் வெட்டுதல் • பசித்தோர்க்கு உணவு • தானம்</div>
+                            </div>
+                        </div>
                     </div>"""
 
 
@@ -393,25 +376,25 @@ def svg_rice_chain_and_balloon():
     return """
                     <div class="activity-visual-box" style="border-color:rgba(245,158,11,0.45);">
                         <div class="visual-caption">🎨 பட விளக்கம்: “நான் தனியாகச் செய்தேன்” என்பது ஏன் தவறு? 16 பிரபஞ்ச &amp; மனித இணைப்புகள்!</div>
-                        <svg viewBox="0 0 820 135" class="activity-svg" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="16" y="20" width="230" height="94" rx="12" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="2"/>
-                            <text x="131" y="46" text-anchor="middle" font-size="12.5" font-weight="800" fill="#10b981">🌍 இயற்கைச் சக்திகள் (1-5)</text>
-                            <text x="131" y="68" text-anchor="middle" font-size="11" fill="currentColor">மண் • சூரியன் • மழை</text>
-                            <text x="131" y="88" text-anchor="middle" font-size="11" fill="currentColor">மண்புழு • உழவுப் பசு/காளை</text>
-
-                            <rect x="266" y="20" width="260" height="94" rx="12" fill="rgba(59,130,246,0.12)" stroke="#3b82f6" stroke-width="2"/>
-                            <text x="396" y="46" text-anchor="middle" font-size="12.5" font-weight="800" fill="#3b82f6">🤝 சமுதாய மனிதர்கள் (6-16)</text>
-                            <text x="396" y="68" text-anchor="middle" font-size="11" fill="currentColor">உழவர் • பொறியாளர் • சாக்கு • லாரி</text>
-                            <text x="396" y="88" text-anchor="middle" font-size="11" fill="currentColor">மண்டி • கடை • உப்பு • எரிவாயு • சமையல்</text>
-
-                            <text x="546" y="72" text-anchor="middle" font-size="22" fill="#f59e0b">➔</text>
-
-                            <rect x="568" y="16" width="238" height="102" rx="14" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="2.4"/>
-                            <text x="687" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#f59e0b">🍚 ஒரு பிடி சோறு = கூட்டு அருள்</text>
-                            <text x="687" y="68" text-anchor="middle" font-size="11" fill="currentColor">1 இணைப்பு அறுந்தாலும் சோறு இல்லை!</text>
-                            <text x="687" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#ef4444">∴ “நான் மட்டுமே” என்பது மாயை!</text>
-                            <text x="687" y="106" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8b5cf6">➔ நிஷ்காம்ய சமர்ப்பணமே உண்மை!</text>
-                        </svg>
+                        <div class="diag-flow-row">
+                            <div class="diag-box" style="--db-color:#10b981; background:rgba(16,185,129,0.12);">
+                                <div class="diag-title" style="color:#10b981;">🌍 இயற்கைச் சக்திகள் (1-5)</div>
+                                <div class="diag-sub">மண் • சூரியன் • மழை • மண்புழு • உழவுப் பசு/காளை</div>
+                            </div>
+                            <div class="diag-box" style="--db-color:#3b82f6; background:rgba(59,130,246,0.12);">
+                                <div class="diag-title" style="color:#3b82f6;">🤝 சமுதாய மனிதர்கள் (6-16)</div>
+                                <div class="diag-sub">உழவர் • பொறியாளர் • சாக்கு • லாரி • மண்டி • கடை • உப்பு • எரிவாயு • சமையல்</div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#f59e0b; background:rgba(245,158,11,0.16); border-width:2.4px;">
+                                <div class="diag-title" style="color:#f59e0b;">🍚 ஒரு பிடி சோறு = கூட்டு அருள்</div>
+                                <div class="diag-sub">
+                                    1 இணைப்பு அறுந்தாலும் சோறு இல்லை!<br>
+                                    <strong style="color:#ef4444;">∴ “நான் மட்டுமே” என்பது மாயை!</strong><br>
+                                    <strong style="color:#8b5cf6;">➔ நிஷ்காம்ய சமர்ப்பணமே உண்மை!</strong>
+                                </div>
+                            </div>
+                        </div>
                     </div>"""
 
 
@@ -419,26 +402,22 @@ def svg_ego_balloon():
     return """
                     <div class="activity-visual-box" style="border-color:rgba(239,68,68,0.45);">
                         <div class="visual-caption">🎨 பட விளக்கம்: இறுக்கிய கையைத் திறந்தால்தான் பிறருக்குச் சேவை செய்ய முடியும் (ஈஸ்வர சமர்ப்பணம்)</div>
-                        <svg viewBox="0 0 820 120" class="activity-svg" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="20" y="16" width="240" height="88" rx="12" fill="rgba(239,68,68,0.12)" stroke="#ef4444" stroke-width="2"/>
-                            <text x="140" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#ef4444">✊ அடைபட்ட கை (பந்தம்)</text>
-                            <text x="140" y="66" text-anchor="middle" font-size="11" fill="currentColor">“நான் செய்தேன், பாராட்டு வேண்டும்”</text>
-                            <text x="140" y="84" text-anchor="middle" font-size="10.5" fill="currentColor">பலூனைப் பிடித்திருப்பதால் சேவைக்கு வழியில்லை</text>
-
-                            <text x="290" y="66" text-anchor="middle" font-size="22" fill="#f59e0b">➔</text>
-
-                            <rect x="320" y="16" width="210" height="88" rx="12" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="2"/>
-                            <text x="425" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#f59e0b">🎈 ஈஸ்வர அர்ப்பணம்</text>
-                            <text x="425" y="66" text-anchor="middle" font-size="11" fill="currentColor">அகந்தை &amp; எதிர்பார்ப்பை</text>
-                            <text x="425" y="84" text-anchor="middle" font-size="11" fill="currentColor">குலதெய்வம் / இறைவனிடம் விடுதல்</text>
-
-                            <text x="560" y="66" text-anchor="middle" font-size="22" fill="#10b981">➔</text>
-
-                            <rect x="590" y="16" width="210" height="88" rx="12" fill="rgba(16,185,129,0.14)" stroke="#10b981" stroke-width="2.2"/>
-                            <text x="695" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#10b981">🤲 திறந்த சேவைக் கரங்கள்</text>
-                            <text x="695" y="66" text-anchor="middle" font-size="11" fill="currentColor">பயமின்றி, மன அழுத்தமின்றி</text>
-                            <text x="695" y="84" text-anchor="middle" font-size="11" font-weight="800" fill="#10b981">உலகுக்கு ஆனந்தச் சேவை!</text>
-                        </svg>
+                        <div class="diag-flow-row">
+                            <div class="diag-box" style="--db-color:#ef4444; background:rgba(239,68,68,0.12);">
+                                <div class="diag-title" style="color:#ef4444;">✊ அடைபட்ட கை (பந்தம்)</div>
+                                <div class="diag-sub">“நான் செய்தேன், பாராட்டு வேண்டும்” — பலூனைப் பிடித்திருப்பதால் சேவைக்கு வழியில்லை</div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#f59e0b; background:rgba(245,158,11,0.12);">
+                                <div class="diag-title" style="color:#f59e0b;">🎈 ஈஸ்வர அர்ப்பணம்</div>
+                                <div class="diag-sub">அகந்தை &amp; எதிர்பார்ப்பைக் குலதெய்வம் / இறைவனிடம் விடுதல்</div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#10b981; background:rgba(16,185,129,0.14);">
+                                <div class="diag-title" style="color:#10b981;">🤲 திறந்த சேவைக் கரங்கள்</div>
+                                <div class="diag-sub">பயமின்றி, மன அழுத்தமின்றி <strong>உலகுக்கு ஆனந்தச் சேவை!</strong></div>
+                            </div>
+                        </div>
                     </div>"""
 
 
@@ -446,64 +425,44 @@ def svg_final_pledge_ancestors():
     return """
                     <div class="activity-visual-box" style="border-color:rgba(139,92,246,0.45);">
                         <div class="visual-caption">🎨 பட விளக்கம்: “என்னால் என்ன செய்ய முடியும்?” — நம் முன்னோர்களின் வழியில் கூடிச் சிந்தித்து, தூய நோக்கோடு இறைவனிடம் சரணடைதல்</div>
-                        <svg viewBox="0 0 820 125" class="activity-svg" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="14" y="16" width="246" height="92" rx="12" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="2"/>
-                            <text x="137" y="42" text-anchor="middle" font-size="12.5" font-weight="800" fill="#f59e0b">🏛️ 1. முன்னோர் வழி கூட்டுச் சிந்தனை</text>
-                            <text x="137" y="64" text-anchor="middle" font-size="11" fill="currentColor">இங்கு நாம் கூடித் தர்மத்தை</text>
-                            <text x="137" y="84" text-anchor="middle" font-size="11" fill="currentColor">விவாதிப்பதே பெரிய அறப்பணி!</text>
-
-                            <text x="278" y="68" text-anchor="middle" font-size="20" fill="#8b5cf6">➔</text>
-
-                            <rect x="296" y="16" width="246" height="92" rx="12" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="2"/>
-                            <text x="419" y="42" text-anchor="middle" font-size="12.5" font-weight="800" fill="#10b981">💪 2. இயன்ற சிறந்த பங்களிப்பு</text>
-                            <text x="419" y="64" text-anchor="middle" font-size="11" fill="currentColor">நம்மால் முடிந்ததை நேர்மையாகவும்</text>
-                            <text x="419" y="84" text-anchor="middle" font-size="11" fill="currentColor">தூய மன நோக்கோடும் செய்தல்</text>
-
-                            <text x="560" y="68" text-anchor="middle" font-size="20" fill="#8b5cf6">➔</text>
-
-                            <rect x="578" y="16" width="228" height="92" rx="12" fill="rgba(139,92,246,0.16)" stroke="#8b5cf6" stroke-width="2.2"/>
-                            <text x="692" y="42" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8b5cf6">🙏 3. இறைவனிடம் சரணாகதி</text>
-                            <text x="692" y="64" text-anchor="middle" font-size="11" fill="currentColor">செயலை விட மன நோக்கமே உயர்ந்தது!</text>
-                            <text x="692" y="84" text-anchor="middle" font-size="11" font-weight="800" fill="#8b5cf6">பலனை ஈஸ்வரனிடம் ஒப்படைத்தல்</text>
-                        </svg>
+                        <div class="diag-flow-row">
+                            <div class="diag-box" style="--db-color:#f59e0b; background:rgba(245,158,11,0.12);">
+                                <div class="diag-title" style="color:#f59e0b;">🏛️ 1. முன்னோர் வழி கூட்டுச் சிந்தனை</div>
+                                <div class="diag-sub">இங்கு நாம் கூடித் தர்மத்தை விவாதிப்பதே பெரிய அறப்பணி!</div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#10b981; background:rgba(16,185,129,0.12);">
+                                <div class="diag-title" style="color:#10b981;">💪 2. இயன்ற சிறந்த பங்களிப்பு</div>
+                                <div class="diag-sub">நம்மால் முடிந்ததை நேர்மையாகவும் தூய மன நோக்கோடும் செய்தல்</div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#8b5cf6; background:rgba(139,92,246,0.16);">
+                                <div class="diag-title" style="color:#8b5cf6;">🙏 3. இறைவனிடம் சரணாகதி</div>
+                                <div class="diag-sub">செயலை விட மன நோக்கமே உயர்ந்தது! <strong>பலனை ஈஸ்வரனிடம் ஒப்படைத்தல்</strong></div>
+                            </div>
+                        </div>
                     </div>"""
 
 
 def svg_activity_7_1_summary_wheel():
-    return """
+    items = [
+        ("1. நித்யம்", "தினசரி கடமை &bull; 5 மகா யக்ஞம்", "#10b981"),
+        ("2. நைமித்திகம்", "திதி, பண்டிகை &bull; 16 சம்ஸ்காரம்", "#3b82f6"),
+        ("3. காம்யம்", "தர்ம ஆசை &bull; பலன் நோக்கம்", "#f59e0b"),
+        ("4. நிஷித்தம்", "வள்ளலார் 44 &bull; பாவம் விலக்கல்", "#ef4444"),
+        ("5. பிராயச்சித்தம்", "மரம், விரதம் &bull; ஆக்கப் பரிகாரம்", "#06b6d4"),
+        ("6. நிஷ்காம்யம்", "பலன் எதிர்பாரா ஈஸ்வர அர்ப்பணம்", "#8b5cf6"),
+    ]
+    cards = "".join(
+        f'<div class="diag-box" style="--db-color:{c}; background:rgba(148,163,184,0.08);">'
+        f'<div class="diag-title" style="color:{c};">{h}</div>'
+        f'<div class="diag-sub">{s}</div></div>'
+        for h, s, c in items
+    )
+    return f"""
                     <div class="activity-visual-box" style="border-color:rgba(6,182,212,0.45);">
                         <div class="visual-caption">🎨 பட விளக்கம்: 12 வாழ்க்கைச் சூழல் தொகுப்புச் சோதனை — 6 கர்மாக்களின் விரைவு அடையாளக் குறியீடு</div>
-                        <svg viewBox="0 0 820 115" class="activity-svg" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="10" y="14" width="126" height="86" rx="10" fill="rgba(16,185,129,0.14)" stroke="#10b981" stroke-width="2"/>
-                            <text x="73" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#10b981">1. நித்யம்</text>
-                            <text x="73" y="60" text-anchor="middle" font-size="10" fill="currentColor">தினசரி கடமை</text>
-                            <text x="73" y="78" text-anchor="middle" font-size="10" fill="currentColor">5 மகா யக்ஞம்</text>
-
-                            <rect x="145" y="14" width="126" height="86" rx="10" fill="rgba(59,130,246,0.14)" stroke="#3b82f6" stroke-width="2"/>
-                            <text x="208" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#3b82f6">2. நைமித்திகம்</text>
-                            <text x="208" y="60" text-anchor="middle" font-size="10" fill="currentColor">திதி, பண்டிகை</text>
-                            <text x="208" y="78" text-anchor="middle" font-size="10" fill="currentColor">16 சம்ஸ்காரம்</text>
-
-                            <rect x="280" y="14" width="126" height="86" rx="10" fill="rgba(245,158,11,0.14)" stroke="#f59e0b" stroke-width="2"/>
-                            <text x="343" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#f59e0b">3. காம்யம்</text>
-                            <text x="343" y="60" text-anchor="middle" font-size="10" fill="currentColor">தர்ம ஆசை</text>
-                            <text x="343" y="78" text-anchor="middle" font-size="10" fill="currentColor">பலன் நோக்கம்</text>
-
-                            <rect x="415" y="14" width="126" height="86" rx="10" fill="rgba(239,68,68,0.14)" stroke="#ef4444" stroke-width="2"/>
-                            <text x="478" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#ef4444">4. நிஷித்தம்</text>
-                            <text x="478" y="60" text-anchor="middle" font-size="10" fill="currentColor">வள்ளலார் 44</text>
-                            <text x="478" y="78" text-anchor="middle" font-size="10" fill="currentColor">பாவம் விலக்கல்</text>
-
-                            <rect x="550" y="14" width="126" height="86" rx="10" fill="rgba(6,182,212,0.14)" stroke="#06b6d4" stroke-width="2"/>
-                            <text x="613" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#06b6d4">5. பிராயச்சித்தம்</text>
-                            <text x="613" y="60" text-anchor="middle" font-size="10" fill="currentColor">மரம், விரதம்</text>
-                            <text x="613" y="78" text-anchor="middle" font-size="10" fill="currentColor">ஆக்கப் பரிகாரம்</text>
-
-                            <rect x="685" y="14" width="126" height="86" rx="10" fill="rgba(139,92,246,0.18)" stroke="#8b5cf6" stroke-width="2.4"/>
-                            <text x="748" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#8b5cf6">6. நிஷ்காம்யம்</text>
-                            <text x="748" y="60" text-anchor="middle" font-size="10" fill="currentColor">பலன் எதிர்பாரா</text>
-                            <text x="748" y="78" text-anchor="middle" font-size="10" font-weight="800" fill="#8b5cf6">ஈஸ்வர அர்ப்பணம்</text>
-                        </svg>
+                        <div class="diag-auto-grid" style="grid-template-columns:repeat(6, 1fr);">{cards}</div>
                     </div>"""
 
 
@@ -810,6 +769,40 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
         }
         .activity-svg { width: 100%; max-width: 860px; height: auto; display: block; margin: 0 auto; color: var(--text-main); }
 
+        /* Responsive Auto-Wrapping Visual Diagram Components */
+        .diag-flow-row { display: flex; align-items: stretch; gap: 10px; flex-wrap: nowrap; }
+        .diag-flow-row > .diag-box { flex: 1; min-width: 0; }
+        .diag-arrow { display: flex; align-items: center; justify-content: center; font-size: 1.45rem; font-weight: 900; color: var(--saffron-primary); flex-shrink: 0; padding: 0 2px; }
+        .diag-split-2 { display: grid; grid-template-columns: 0.9fr 1.6fr; gap: 12px; align-items: stretch; }
+        .diag-auto-grid { display: grid; gap: 10px; align-items: stretch; }
+        .diag-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+        .diag-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+        .diag-shad-flow { display: grid; grid-template-columns: 1.45fr auto 1fr; gap: 12px; align-items: center; }
+        .diag-shad-left { display: flex; flex-direction: column; gap: 10px; }
+        .diag-shad-mid { display: flex; align-items: center; justify-content: center; }
+        .diag-pill-arrow {
+            background: #8b5cf6; color: #fff; font-weight: 800; font-size: 0.8rem;
+            padding: 6px 12px; border-radius: 999px; white-space: nowrap; text-align: center;
+        }
+        .diag-box {
+            border: 2px solid var(--db-color, var(--border-color)); border-radius: 12px;
+            padding: 12px 13px; text-align: center; display: flex; flex-direction: column;
+            justify-content: center; gap: 4px; overflow-wrap: break-word; word-break: break-word;
+        }
+        .diag-subbox {
+            border: 1.5px solid var(--db-color, var(--border-color)); border-radius: 9px;
+            padding: 8px 10px; text-align: center; display: flex; flex-direction: column;
+            gap: 3px; font-size: 0.78rem; line-height: 1.4; overflow-wrap: break-word;
+        }
+        .diag-inner-pill {
+            border: 1.5px solid #10b981; border-radius: 8px; padding: 8px 10px;
+            font-size: 0.8rem; line-height: 1.45; margin-top: 4px;
+        }
+        .diag-icon-wrap { display: flex; justify-content: center; margin-bottom: 2px; }
+        .diag-emoji { font-size: 1.5rem; line-height: 1.2; }
+        .diag-title { font-family: var(--font-heading); font-size: 0.94rem; font-weight: 800; line-height: 1.35; }
+        .diag-sub { font-size: 0.8rem; color: var(--text-muted); line-height: 1.45; }
+
         .activity-takeaway-box {
             background: linear-gradient(135deg, rgba(16,185,129,0.12), rgba(59,130,246,0.08));
             border: 2px solid #10b981; border-radius: var(--radius-md);
@@ -1003,12 +996,19 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
             .agenda-cards-grid-7 { grid-template-columns: repeat(4, 1fr); }
             .card-grid-3, .card-grid-4, .one-pager-karma-strip { grid-template-columns: repeat(2, 1fr); }
             .rice-chain-grid { grid-template-columns: repeat(2, 1fr); }
+            .diag-shad-flow { grid-template-columns: 1fr; }
+            .diag-split-2 { grid-template-columns: 1fr; }
+            .diag-auto-grid { grid-template-columns: repeat(2, 1fr) !important; }
         }
         @media (max-width: 768px) {
             .hero-title { font-size: 1.65rem; }
             .agenda-cards-grid-7, .card-grid-2, .card-grid-3, .card-grid-4,
             .samskaras-grid, .one-pager-grid-2, .one-pager-karma-strip,
-            .star-columns-grid, .rice-chain-grid, .rishi-list-scroll { grid-template-columns: 1fr; }
+            .star-columns-grid, .rice-chain-grid, .rishi-list-scroll,
+            .diag-grid-2, .diag-grid-3 { grid-template-columns: 1fr; }
+            .diag-flow-row { flex-direction: column; }
+            .diag-arrow { transform: rotate(90deg); padding: 4px 0; }
+            .diag-auto-grid { grid-template-columns: 1fr !important; }
         }
 
         /* ============================================================== */
@@ -1052,6 +1052,10 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
             .card-grid-4 { display: grid !important; grid-template-columns: repeat(2, 1fr) !important; gap: 6px !important; }
             .star-columns-grid { display: grid !important; grid-template-columns: repeat(5, 1fr) !important; gap: 6px !important; }
             .rice-chain-grid { display: grid !important; grid-template-columns: repeat(4, 1fr) !important; gap: 5px !important; }
+            .diag-box, .diag-subbox, .diag-inner-pill { background: #fff !important; color: #000 !important; border-color: #444 !important; padding: 6px 8px !important; }
+            .diag-title { font-size: 8.4pt !important; color: #000 !important; }
+            .diag-sub, .diag-subbox { font-size: 7.4pt !important; color: #222 !important; }
+            .diag-pill-arrow { background: #eee !important; color: #000 !important; border: 1px solid #444 !important; }
             .rishi-list-scroll { max-height: none !important; overflow: visible !important; display: block !important; }
 
             .annexures-hub { border-top: 2px solid #000 !important; padding: 8px 0 !important; page-break-before: always !important; break-before: page !important; }
