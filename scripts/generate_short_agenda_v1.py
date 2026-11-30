@@ -86,11 +86,11 @@ def generate_rishi_rows(rishis):
         rows.append(f"""
         <tr>
             <td style="text-align:center; font-weight:bold;">{r['id']}</td>
-            <td><strong>{r['name_ta']}</strong><br><small style="color:#444;">{r['name_en']}</small></td>
+            <td><strong>{r['name_ta']}</strong> <small style="color:#444;">({r['name_en']})</small></td>
             <td><span class="annex-cat-badge">{r['category_ta']}</span></td>
-            <td>{r['contrib_ta']}<br><small style="color:#555;">{r['contrib_en']}</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>{r['contrib_ta']} <small style="color:#555;">&bull; {r['contrib_en']}</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>""")
     return "".join(rows)
 
@@ -1063,18 +1063,23 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
             #annexure-1 { page-break-before: auto !important; break-before: auto !important; }
 
             /* EXACT 2-PAGE FRONT & BACK RISHI ANNEXURE (25 per page) */
-            .rishi-page-sheet { page-break-inside: avoid !important; break-inside: avoid !important; }
+            #annexure-5 { padding: 4px 6px !important; margin: 0 !important; }
+            #annexure-5 .annexure-header { margin-bottom: 4px !important; padding-bottom: 4px !important; }
+            #annexure-5 .annexure-title { font-size: 9.5pt !important; margin-top: 2px !important; }
+            #annexure-5 .annexure-tag { font-size: 6.5pt !important; padding: 1px 6px !important; }
+            .rishi-page-label { font-size: 6.5pt !important; padding: 1px 6px !important; margin: 2px 0 3px 0 !important; }
+            .rishi-page-sheet { page-break-inside: auto !important; break-inside: auto !important; }
             .rishi-page-1 { page-break-after: always !important; break-after: page !important; }
-            .rishi-annex-table { width: 100% !important; border-collapse: collapse !important; table-layout: fixed !important; font-size: 6.5pt !important; line-height: 1.16 !important; }
+            .rishi-annex-table { width: 100% !important; border-collapse: collapse !important; table-layout: fixed !important; font-size: 5.8pt !important; line-height: 1.12 !important; }
             .rishi-annex-table thead { display: table-header-group !important; }
             .rishi-annex-table tr { page-break-inside: avoid !important; break-inside: avoid !important; }
             .rishi-annex-table th, .rishi-annex-table td {
-                border: 1px solid #555 !important; padding: 2px 4px !important; color: #000 !important; background: #fff !important;
+                border: 1px solid #555 !important; padding: 1.5px 3px !important; color: #000 !important; background: #fff !important;
                 word-wrap: break-word !important;
             }
-            .rishi-annex-table th { background: #e8e8e8 !important; font-weight: bold !important; }
-            .rishi-annex-table small { font-size: 5.8pt !important; color: #333 !important; }
-            .rishi-annex-table .annex-cat-badge { font-size: 5.8pt !important; padding: 1px 3px !important; background: #eee !important; color: #000 !important; border: 1px solid #999 !important; }
+            .rishi-annex-table th { background: #e8e8e8 !important; font-weight: bold !important; font-size: 6pt !important; }
+            .rishi-annex-table small { font-size: 5.3pt !important; color: #333 !important; }
+            .rishi-annex-table .annex-cat-badge { font-size: 5.2pt !important; padding: 0 2px !important; background: #eee !important; color: #000 !important; border: 1px solid #aaa !important; }
 
             /* 1-Pager Takeaway Sheet */
             .one-pager-sheet { border: 2px solid #000 !important; background: #fff !important; color: #000 !important; padding: 10px 12px !important; page-break-inside: avoid !important; break-inside: avoid !important; }
@@ -2908,11 +2913,11 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
                         <thead>
                             <tr>
                                 <th style="width:4%; text-align:center;">#</th>
-                                <th style="width:24%;">ரிஷியின் பெயர் (Name)</th>
-                                <th style="width:18%;">மரபு (Category)</th>
-                                <th style="width:40%;">மகத்தான பங்களிப்பு (Key Legacy)</th>
-                                <th style="width:7%; text-align:center;">தெரியும்</th>
-                                <th style="width:7%; text-align:center;">தேர்வு [★]</th>
+                                <th style="width:21%;">ரிஷியின் பெயர் (Name)</th>
+                                <th style="width:15%;">மரபு (Category)</th>
+                                <th style="width:48%;">மகத்தான பங்களிப்பு (Key Legacy)</th>
+                                <th style="width:6%; text-align:center;">தெரியும்</th>
+                                <th style="width:6%; text-align:center;">தேர்வு [★]</th>
                             </tr>
                         </thead>
                         <tbody>{rishi_page1_rows}</tbody>
@@ -2926,11 +2931,11 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
                         <thead>
                             <tr>
                                 <th style="width:4%; text-align:center;">#</th>
-                                <th style="width:24%;">ரிஷியின் பெயர் (Name)</th>
-                                <th style="width:18%;">மரபு (Category)</th>
-                                <th style="width:40%;">மகத்தான பங்களிப்பு (Key Legacy)</th>
-                                <th style="width:7%; text-align:center;">தெரியும்</th>
-                                <th style="width:7%; text-align:center;">தேர்வு [★]</th>
+                                <th style="width:21%;">ரிஷியின் பெயர் (Name)</th>
+                                <th style="width:15%;">மரபு (Category)</th>
+                                <th style="width:48%;">மகத்தான பங்களிப்பு (Key Legacy)</th>
+                                <th style="width:6%; text-align:center;">தெரியும்</th>
+                                <th style="width:6%; text-align:center;">தேர்வு [★]</th>
                             </tr>
                         </thead>
                         <tbody>{rishi_page2_rows}</tbody>

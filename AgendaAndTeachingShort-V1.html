@@ -571,18 +571,23 @@
             #annexure-1 { page-break-before: auto !important; break-before: auto !important; }
 
             /* EXACT 2-PAGE FRONT & BACK RISHI ANNEXURE (25 per page) */
-            .rishi-page-sheet { page-break-inside: avoid !important; break-inside: avoid !important; }
+            #annexure-5 { padding: 4px 6px !important; margin: 0 !important; }
+            #annexure-5 .annexure-header { margin-bottom: 4px !important; padding-bottom: 4px !important; }
+            #annexure-5 .annexure-title { font-size: 9.5pt !important; margin-top: 2px !important; }
+            #annexure-5 .annexure-tag { font-size: 6.5pt !important; padding: 1px 6px !important; }
+            .rishi-page-label { font-size: 6.5pt !important; padding: 1px 6px !important; margin: 2px 0 3px 0 !important; }
+            .rishi-page-sheet { page-break-inside: auto !important; break-inside: auto !important; }
             .rishi-page-1 { page-break-after: always !important; break-after: page !important; }
-            .rishi-annex-table { width: 100% !important; border-collapse: collapse !important; table-layout: fixed !important; font-size: 6.5pt !important; line-height: 1.16 !important; }
+            .rishi-annex-table { width: 100% !important; border-collapse: collapse !important; table-layout: fixed !important; font-size: 5.8pt !important; line-height: 1.12 !important; }
             .rishi-annex-table thead { display: table-header-group !important; }
             .rishi-annex-table tr { page-break-inside: avoid !important; break-inside: avoid !important; }
             .rishi-annex-table th, .rishi-annex-table td {
-                border: 1px solid #555 !important; padding: 2px 4px !important; color: #000 !important; background: #fff !important;
+                border: 1px solid #555 !important; padding: 1.5px 3px !important; color: #000 !important; background: #fff !important;
                 word-wrap: break-word !important;
             }
-            .rishi-annex-table th { background: #e8e8e8 !important; font-weight: bold !important; }
-            .rishi-annex-table small { font-size: 5.8pt !important; color: #333 !important; }
-            .rishi-annex-table .annex-cat-badge { font-size: 5.8pt !important; padding: 1px 3px !important; background: #eee !important; color: #000 !important; border: 1px solid #999 !important; }
+            .rishi-annex-table th { background: #e8e8e8 !important; font-weight: bold !important; font-size: 6pt !important; }
+            .rishi-annex-table small { font-size: 5.3pt !important; color: #333 !important; }
+            .rishi-annex-table .annex-cat-badge { font-size: 5.2pt !important; padding: 0 2px !important; background: #eee !important; color: #000 !important; border: 1px solid #aaa !important; }
 
             /* 1-Pager Takeaway Sheet */
             .one-pager-sheet { border: 2px solid #000 !important; background: #fff !important; color: #000 !important; padding: 10px 12px !important; page-break-inside: avoid !important; break-inside: avoid !important; }
@@ -2752,213 +2757,213 @@
                         <thead>
                             <tr>
                                 <th style="width:4%; text-align:center;">#</th>
-                                <th style="width:24%;">ரிஷியின் பெயர் (Name)</th>
-                                <th style="width:18%;">மரபு (Category)</th>
-                                <th style="width:40%;">மகத்தான பங்களிப்பு (Key Legacy)</th>
-                                <th style="width:7%; text-align:center;">தெரியும்</th>
-                                <th style="width:7%; text-align:center;">தேர்வு [★]</th>
+                                <th style="width:21%;">ரிஷியின் பெயர் (Name)</th>
+                                <th style="width:15%;">மரபு (Category)</th>
+                                <th style="width:48%;">மகத்தான பங்களிப்பு (Key Legacy)</th>
+                                <th style="width:6%; text-align:center;">தெரியும்</th>
+                                <th style="width:6%; text-align:center;">தேர்வு [★]</th>
                             </tr>
                         </thead>
                         <tbody>
         <tr>
             <td style="text-align:center; font-weight:bold;">1</td>
-            <td><strong>அகத்தியர்</strong><br><small style="color:#444;">Agastya</small></td>
+            <td><strong>அகத்தியர்</strong> <small style="color:#444;">(Agastya)</small></td>
             <td><span class="annex-cat-badge">சப்தரிஷி / சித்தர்</span></td>
-            <td>தமிழ் இலக்கணம் (அகத்தியம்), ஆதித்ய ஹிருதயம், சித்த மருத்துவம், தென்னக ஆன்மீகம்<br><small style="color:#555;">Agattiyam, Aditya Hridaya Stotram, Siddha Medicine, Guru of Southern Bharatam</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>தமிழ் இலக்கணம் (அகத்தியம்), ஆதித்ய ஹிருதயம், சித்த மருத்துவம், தென்னக ஆன்மீகம் <small style="color:#555;">&bull; Agattiyam, Aditya Hridaya Stotram, Siddha Medicine, Guru of Southern Bharatam</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">2</td>
-            <td><strong>வசிஷ்டர்</strong><br><small style="color:#444;">Vashishta</small></td>
+            <td><strong>வசிஷ்டர்</strong> <small style="color:#444;">(Vashishta)</small></td>
             <td><span class="annex-cat-badge">பிரம்மரிஷி / சப்தரிஷி</span></td>
-            <td>யோக வாசிஷ்டம், ரிக்வேத 7-ஆம் மண்டலம், ஸ்ரீராமபிரானின் குலகுரு<br><small style="color:#555;">Yoga Vasishta, Rigveda Mandala 7, Kula Guru of Sri Rama</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>யோக வாசிஷ்டம், ரிக்வேத 7-ஆம் மண்டலம், ஸ்ரீராமபிரானின் குலகுரு <small style="color:#555;">&bull; Yoga Vasishta, Rigveda Mandala 7, Kula Guru of Sri Rama</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">3</td>
-            <td><strong>விஸ்வாமித்திரர்</strong><br><small style="color:#444;">Vishwamitra</small></td>
+            <td><strong>விஸ்வாமித்திரர்</strong> <small style="color:#444;">(Vishwamitra)</small></td>
             <td><span class="annex-cat-badge">பிரம்மரிஷி / சப்தரிஷி</span></td>
-            <td>காயத்ரி மகா மந்திரத்தை உலகிற்கு அருளியவர், பால-அதிபாலா வித்தைகள் வழங்கி ராம-லட்சுமணரை வழிநடத்தியவர்<br><small style="color:#555;">Revealer of Gayatri Maha Mantra, Balakanda Guide of Rama & Lakshmana</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>காயத்ரி மகா மந்திரத்தை உலகிற்கு அருளியவர், பால-அதிபாலா வித்தைகள் வழங்கி ராம-லட்சுமணரை வழிநடத்தியவர் <small style="color:#555;">&bull; Revealer of Gayatri Maha Mantra, Balakanda Guide of Rama & Lakshmana</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">4</td>
-            <td><strong>பரத்வாஜர்</strong><br><small style="color:#444;">Bharadwaja</small></td>
+            <td><strong>பரத்வாஜர்</strong> <small style="color:#444;">(Bharadwaja)</small></td>
             <td><span class="annex-cat-badge">சப்தரிஷி / ஆயுர்வேதம்</span></td>
-            <td>ஆயுர்வேத மருத்துவம், ரிக்வேத 6-ஆம் மண்டலம், யந்திர சர்வஸ்வம் (விமான சாஸ்திர மூல நூல்)<br><small style="color:#555;">Ayurveda teachings, Rigveda Mandala 6, Aviation Science (Yantra Sarvasva)</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>ஆயுர்வேத மருத்துவம், ரிக்வேத 6-ஆம் மண்டலம், யந்திர சர்வஸ்வம் (விமான சாஸ்திர மூல நூல்) <small style="color:#555;">&bull; Ayurveda teachings, Rigveda Mandala 6, Aviation Science (Yantra Sarvasva)</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">5</td>
-            <td><strong>அத்திரி</strong><br><small style="color:#444;">Atri</small></td>
+            <td><strong>அத்திரி</strong> <small style="color:#444;">(Atri)</small></td>
             <td><span class="annex-cat-badge">பிரம்மரிஷி / சப்தரிஷி</span></td>
-            <td>ரிக்வேத 5-ஆம் மண்டலம், தத்தாத்ரேயர், துர்வாசர் மற்றும் சந்திரனின் தந்தை, அனுசூயையின் கணவர்<br><small style="color:#555;">Rigveda Mandala 5, Father of Dattatreya, Durvasa & Chandra, Husband of Anasuya</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>ரிக்வேத 5-ஆம் மண்டலம், தத்தாத்ரேயர், துர்வாசர் மற்றும் சந்திரனின் தந்தை, அனுசூயையின் கணவர் <small style="color:#555;">&bull; Rigveda Mandala 5, Father of Dattatreya, Durvasa & Chandra, Husband of Anasuya</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">6</td>
-            <td><strong>கௌதமர்</strong><br><small style="color:#444;">Gautama</small></td>
+            <td><strong>கௌதமர்</strong> <small style="color:#444;">(Gautama)</small></td>
             <td><span class="annex-cat-badge">சப்தரிஷி / நியாய தத்துவம்</span></td>
-            <td>நியாய தத்துவ சூத்திரங்கள், கோதாவரி நதி பூமிக்கு வரக் காரணமான தவமுனிவர்<br><small style="color:#555;">Nyaya Sutras, Rigvedic hymns, Brought sacred Godavari river to Earth</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>நியாய தத்துவ சூத்திரங்கள், கோதாவரி நதி பூமிக்கு வரக் காரணமான தவமுனிவர் <small style="color:#555;">&bull; Nyaya Sutras, Rigvedic hymns, Brought sacred Godavari river to Earth</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">7</td>
-            <td><strong>ஜமதக்னி</strong><br><small style="color:#444;">Jamadagni</small></td>
+            <td><strong>ஜமதக்னி</strong> <small style="color:#444;">(Jamadagni)</small></td>
             <td><span class="annex-cat-badge">சப்தரிஷி / பிருகு குலம்</span></td>
-            <td>பரசுராமரின் தந்தை, அக்னி வித்தையின் அதிபதி, அசைக்க முடியாத தவவலிமை மிக்கவர்<br><small style="color:#555;">Father of Parashurama, Master of Agni Vidya and Deep Penance</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>பரசுராமரின் தந்தை, அக்னி வித்தையின் அதிபதி, அசைக்க முடியாத தவவலிமை மிக்கவர் <small style="color:#555;">&bull; Father of Parashurama, Master of Agni Vidya and Deep Penance</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">8</td>
-            <td><strong>காசியபர்</strong><br><small style="color:#444;">Kashyapa</small></td>
+            <td><strong>காசியபர்</strong> <small style="color:#444;">(Kashyapa)</small></td>
             <td><span class="annex-cat-badge">பிரஜாபதி / சப்தரிஷி</span></td>
-            <td>ஆதித்யர்கள், தைத்தியர்கள், பறவைகள், தாவரங்களின் மூலத் தந்தை; காஷ்மீர மண்ணின் அமைப்பாளர்<br><small style="color:#555;">Progenitor of Adityas, Daityas, birds, plants; Namesake of Kashmir Valley</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>ஆதித்யர்கள், தைத்தியர்கள், பறவைகள், தாவரங்களின் மூலத் தந்தை; காஷ்மீர மண்ணின் அமைப்பாளர் <small style="color:#555;">&bull; Progenitor of Adityas, Daityas, birds, plants; Namesake of Kashmir Valley</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">9</td>
-            <td><strong>பிருகு</strong><br><small style="color:#444;">Bhrigu</small></td>
+            <td><strong>பிருகு</strong> <small style="color:#444;">(Bhrigu)</small></td>
             <td><span class="annex-cat-badge">பிரம்ம மானசபுத்திரர் / ஜோதிடம்</span></td>
-            <td>பிருகு சம்ஹிதை (ஜோதிட சாஸ்திரம்), தைத்திரீய உபநிடத பிருகு வல்லி ஆசிரியர்<br><small style="color:#555;">Bhrigu Samhita (Astrology), Taittiriya Upanishad Bhrigu Valli Author</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>பிருகு சம்ஹிதை (ஜோதிட சாஸ்திரம்), தைத்திரீய உபநிடத பிருகு வல்லி ஆசிரியர் <small style="color:#555;">&bull; Bhrigu Samhita (Astrology), Taittiriya Upanishad Bhrigu Valli Author</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">10</td>
-            <td><strong>மனு (சுவாயம்புவ மனு)</strong><br><small style="color:#444;">Svayambhuva Manu</small></td>
+            <td><strong>மனு (சுவாயம்புவ மனு)</strong> <small style="color:#444;">(Svayambhuva Manu)</small></td>
             <td><span class="annex-cat-badge">மனு / தர்மசாஸ்திரம்</span></td>
-            <td>மனு ஸ்மிருதி ஆசிரியர், மனித குல அறநெறிகளின் முதல் தொகுப்பாளர்<br><small style="color:#555;">Manu Smriti, foundational codifier of ethical duties and law</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>மனு ஸ்மிருதி ஆசிரியர், மனித குல அறநெறிகளின் முதல் தொகுப்பாளர் <small style="color:#555;">&bull; Manu Smriti, foundational codifier of ethical duties and law</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">11</td>
-            <td><strong>நாரதர்</strong><br><small style="color:#444;">Narada</small></td>
+            <td><strong>நாரதர்</strong> <small style="color:#444;">(Narada)</small></td>
             <td><span class="annex-cat-badge">தேவரிஷி</span></td>
-            <td>நாரத பக்தி சூத்திரங்கள், சங்கீத மேதை (மகதி வீணை), உலக க்ஷேம தூதர்<br><small style="color:#555;">Narada Bhakti Sutras, Divine Musician, Universal Harmony Messenger</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>நாரத பக்தி சூத்திரங்கள், சங்கீத மேதை (மகதி வீணை), உலக க்ஷேம தூதர் <small style="color:#555;">&bull; Narada Bhakti Sutras, Divine Musician, Universal Harmony Messenger</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">12</td>
-            <td><strong>கபிலர்</strong><br><small style="color:#444;">Kapila</small></td>
+            <td><strong>கபிலர்</strong> <small style="color:#444;">(Kapila)</small></td>
             <td><span class="annex-cat-badge">சாங்கிய தத்துவ ஆசார்யர்</span></td>
-            <td>சாங்கிய தத்துவத்தை உலகிற்கு அளித்தவர், ஸ்ரீமத் பாகவதத்தில் தாய் தேவஹூதிக்கு தத்துவ உபதேசம்<br><small style="color:#555;">Founder of Samkhya philosophy, teacher of Devahuti in Srimad Bhagavatam</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>சாங்கிய தத்துவத்தை உலகிற்கு அளித்தவர், ஸ்ரீமத் பாகவதத்தில் தாய் தேவஹூதிக்கு தத்துவ உபதேசம் <small style="color:#555;">&bull; Founder of Samkhya philosophy, teacher of Devahuti in Srimad Bhagavatam</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">13</td>
-            <td><strong>தத்தாத்ரேயர்</strong><br><small style="color:#444;">Dattatreya</small></td>
+            <td><strong>தத்தாத்ரேயர்</strong> <small style="color:#444;">(Dattatreya)</small></td>
             <td><span class="annex-cat-badge">மும்மூர்த்தி அவதூதர்</span></td>
-            <td>இயற்கையின் 24 குருக்களிடமிருந்து ஞானம் பெற்றவர், அவதூத கீதை அருளியவர்<br><small style="color:#555;">Master of 24 Nature Gurus, Avadhuta Gita, Jivanmukti ideal</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>இயற்கையின் 24 குருக்களிடமிருந்து ஞானம் பெற்றவர், அவதூத கீதை அருளியவர் <small style="color:#555;">&bull; Master of 24 Nature Gurus, Avadhuta Gita, Jivanmukti ideal</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">14</td>
-            <td><strong>வேத வியாசர்</strong><br><small style="color:#444;">Veda Vyasa (Krishna Dvaipayana)</small></td>
+            <td><strong>வேத வியாசர்</strong> <small style="color:#444;">(Veda Vyasa (Krishna Dvaipayana))</small></td>
             <td><span class="annex-cat-badge">மகாமுனிவர் / சிரஞ்சீவி</span></td>
-            <td>நான்கு வேதங்களை வகுத்தவர், மகாபாரதம், 18 புராணங்கள், பிரம்ம சூத்திரம் அருளியவர்<br><small style="color:#555;">Classifier of 4 Vedas, Mahabharata, 18 Puranas, Brahma Sutras</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>நான்கு வேதங்களை வகுத்தவர், மகாபாரதம், 18 புராணங்கள், பிரம்ம சூத்திரம் அருளியவர் <small style="color:#555;">&bull; Classifier of 4 Vedas, Mahabharata, 18 Puranas, Brahma Sutras</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">15</td>
-            <td><strong>வால்மீகி</strong><br><small style="color:#444;">Valmiki</small></td>
+            <td><strong>வால்மீகி</strong> <small style="color:#444;">(Valmiki)</small></td>
             <td><span class="annex-cat-badge">ஆதிகவி / மகாமுனிவர்</span></td>
-            <td>24,000 சுலோகங்கள் கொண்ட ஸ்ரீமத் ராமாயணம் இயற்றிய ஆதிகவி<br><small style="color:#555;">Author of Valmiki Ramayana, shelter to Mother Sita and Lava-Kusha</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>24,000 சுலோகங்கள் கொண்ட ஸ்ரீமத் ராமாயணம் இயற்றிய ஆதிகவி <small style="color:#555;">&bull; Author of Valmiki Ramayana, shelter to Mother Sita and Lava-Kusha</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">16</td>
-            <td><strong>சுகப்பிரம்மம்</strong><br><small style="color:#444;">Shukadeva</small></td>
+            <td><strong>சுகப்பிரம்மம்</strong> <small style="color:#444;">(Shukadeva)</small></td>
             <td><span class="annex-cat-badge">பரமஹம்ச ரிஷி</span></td>
-            <td>பரீட்சித்து மகாராஜாவுக்கு 7 நாட்களில் ஸ்ரீமத் பாகவதம் முழுவதையும் உபதேசித்தவர்<br><small style="color:#555;">Expositor of Srimad Bhagavatam in 7 days to King Parikshit</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>பரீட்சித்து மகாராஜாவுக்கு 7 நாட்களில் ஸ்ரீமத் பாகவதம் முழுவதையும் உபதேசித்தவர் <small style="color:#555;">&bull; Expositor of Srimad Bhagavatam in 7 days to King Parikshit</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">17</td>
-            <td><strong>சௌனகர்</strong><br><small style="color:#444;">Shaunaka</small></td>
+            <td><strong>சௌனகர்</strong> <small style="color:#444;">(Shaunaka)</small></td>
             <td><span class="annex-cat-badge">குலபதி மகாமுனிவர்</span></td>
-            <td>நைமிசாரண்ய முனிவர்களின் தலைவர், ரிக்வேத பிராதிசாக்கிய ஆசிரியர்<br><small style="color:#555;">Leader of 88,000 sages at Naimisharanya, Rigveda Pratishakhya</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>நைமிசாரண்ய முனிவர்களின் தலைவர், ரிக்வேத பிராதிசாக்கிய ஆசிரியர் <small style="color:#555;">&bull; Leader of 88,000 sages at Naimisharanya, Rigveda Pratishakhya</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">18</td>
-            <td><strong>பராசரர்</strong><br><small style="color:#444;">Parashara</small></td>
+            <td><strong>பராசரர்</strong> <small style="color:#444;">(Parashara)</small></td>
             <td><span class="annex-cat-badge">ஜோதிட மகாமுனிவர்</span></td>
-            <td>பிருஹத் பராசர ஹோரா சாஸ்திரம் (ஜோதிட மூல நூல்), விஷ்ணு புராணம் அருளியவர், வியாசரின் தந்தை<br><small style="color:#555;">Brihat Parashara Hora Shastra, Vishnu Purana, Father of Veda Vyasa</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>பிருஹத் பராசர ஹோரா சாஸ்திரம் (ஜோதிட மூல நூல்), விஷ்ணு புராணம் அருளியவர், வியாசரின் தந்தை <small style="color:#555;">&bull; Brihat Parashara Hora Shastra, Vishnu Purana, Father of Veda Vyasa</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">19</td>
-            <td><strong>மார்க்கண்டேயர்</strong><br><small style="color:#444;">Markandeya</small></td>
+            <td><strong>மார்க்கண்டேயர்</strong> <small style="color:#444;">(Markandeya)</small></td>
             <td><span class="annex-cat-badge">மகா ம்ருத்யுஞ்சய சிரஞ்சீவி</span></td>
-            <td>தேவி மகாத்மியம் (சப்தசதி) அருளியவர், சிவபக்தியால் காலனை வென்று நித்திய சிரஞ்சீவியானவர்<br><small style="color:#555;">Devi Mahatmya (Durga Saptashati), Conquered Yama via Maha Mrityunjaya</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>தேவி மகாத்மியம் (சப்தசதி) அருளியவர், சிவபக்தியால் காலனை வென்று நித்திய சிரஞ்சீவியானவர் <small style="color:#555;">&bull; Devi Mahatmya (Durga Saptashati), Conquered Yama via Maha Mrityunjaya</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">20</td>
-            <td><strong>துர்வாசர்</strong><br><small style="color:#444;">Durvasa</small></td>
+            <td><strong>துர்வாசர்</strong> <small style="color:#444;">(Durvasa)</small></td>
             <td><span class="annex-cat-badge">சிவாம்ச ரிஷி</span></td>
-            <td>சிவபெருமானின் அம்சமாக அவதரித்தவர், தவ ஒழுக்கத்தையும் பக்தியின் ஆழத்தையும் சோதிப்பவர்<br><small style="color:#555;">Incarnation of Shiva tapas, fierce tester of spiritual sincerity</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>சிவபெருமானின் அம்சமாக அவதரித்தவர், தவ ஒழுக்கத்தையும் பக்தியின் ஆழத்தையும் சோதிப்பவர் <small style="color:#555;">&bull; Incarnation of Shiva tapas, fierce tester of spiritual sincerity</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">21</td>
-            <td><strong>ததீசி</strong><br><small style="color:#444;">Dadhichi</small></td>
+            <td><strong>ததீசி</strong> <small style="color:#444;">(Dadhichi)</small></td>
             <td><span class="annex-cat-badge">தியாக தபோதனர்</span></td>
-            <td>விருத்திராசுரனை அழிக்க இந்திரனின் வஜ்ராயுதத்திற்காக தன் முதுகெலும்பையே ஈந்த தியாக வள்ளல்<br><small style="color:#555;">Gave his own spinal bones for Indra's Vajrayudha to save creation</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>விருத்திராசுரனை அழிக்க இந்திரனின் வஜ்ராயுதத்திற்காக தன் முதுகெலும்பையே ஈந்த தியாக வள்ளல் <small style="color:#555;">&bull; Gave his own spinal bones for Indra's Vajrayudha to save creation</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">22</td>
-            <td><strong>அஷ்டாவக்ரர்</strong><br><small style="color:#444;">Ashtavakra</small></td>
+            <td><strong>அஷ்டாவக்ரர்</strong> <small style="color:#444;">(Ashtavakra)</small></td>
             <td><span class="annex-cat-badge">அத்வைத ஞானி</span></td>
-            <td>அஷ்டாவக்ர கீதை அருளியவர், ஜனக மகாராஜாவுக்கு உடனடி ஆத்ம ஞானம் புகட்டியவர்<br><small style="color:#555;">Ashtavakra Gita, King Janaka's Guru on direct non-dual realization</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>அஷ்டாவக்ர கீதை அருளியவர், ஜனக மகாராஜாவுக்கு உடனடி ஆத்ம ஞானம் புகட்டியவர் <small style="color:#555;">&bull; Ashtavakra Gita, King Janaka's Guru on direct non-dual realization</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">23</td>
-            <td><strong>கண்வர்</strong><br><small style="color:#444;">Kanva</small></td>
+            <td><strong>கண்வர்</strong> <small style="color:#444;">(Kanva)</small></td>
             <td><span class="annex-cat-badge">ரிக்வேத ரிஷி</span></td>
-            <td>ரிக்வேத முதல் மண்டல சூக்தங்கள், சகுந்தலையை அன்போடு வளர்த்த தந்தை<br><small style="color:#555;">Rigveda Mandala 1 suktas, loving foster-father of Shakuntala</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>ரிக்வேத முதல் மண்டல சூக்தங்கள், சகுந்தலையை அன்போடு வளர்த்த தந்தை <small style="color:#555;">&bull; Rigveda Mandala 1 suktas, loving foster-father of Shakuntala</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">24</td>
-            <td><strong>வைசம்பாயனர்</strong><br><small style="color:#444;">Vaishampayana</small></td>
+            <td><strong>வைசம்பாயனர்</strong> <small style="color:#444;">(Vaishampayana)</small></td>
             <td><span class="annex-cat-badge">யஜுர்வேத மூலவர்</span></td>
-            <td>ஜனமேஜய மன்னருக்கு மகாபாரதத்தை முதன்முதலில் முழுமையாக ஓதி அருளியவர்<br><small style="color:#555;">First full narrator of Mahabharata to King Janamejaya; Yajurveda master</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>ஜனமேஜய மன்னருக்கு மகாபாரதத்தை முதன்முதலில் முழுமையாக ஓதி அருளியவர் <small style="color:#555;">&bull; First full narrator of Mahabharata to King Janamejaya; Yajurveda master</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">25</td>
-            <td><strong>கார்கி வாசக்னவி</strong><br><small style="color:#444;">Gargi Vachaknavi</small></td>
+            <td><strong>கார்கி வாசக்னவி</strong> <small style="color:#444;">(Gargi Vachaknavi)</small></td>
             <td><span class="annex-cat-badge">வேதப் பிரம்மவாதினி</span></td>
-            <td>ஜனகரின் அரசவையில் யாக்ஞவல்கியரிடம் “பிரபஞ்சத்தின் நெசவு எது?” என்று தத்துவ வாதம் புரிந்த பேரறிஞர்<br><small style="color:#555;">Brilliant debater against Yajnavalkya in Janaka's court on the ultimate warp and woof of cosmos</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>ஜனகரின் அரசவையில் யாக்ஞவல்கியரிடம் “பிரபஞ்சத்தின் நெசவு எது?” என்று தத்துவ வாதம் புரிந்த பேரறிஞர் <small style="color:#555;">&bull; Brilliant debater against Yajnavalkya in Janaka's court on the ultimate warp and woof of cosmos</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr></tbody>
                     </table>
                 </div>
@@ -2970,213 +2975,213 @@
                         <thead>
                             <tr>
                                 <th style="width:4%; text-align:center;">#</th>
-                                <th style="width:24%;">ரிஷியின் பெயர் (Name)</th>
-                                <th style="width:18%;">மரபு (Category)</th>
-                                <th style="width:40%;">மகத்தான பங்களிப்பு (Key Legacy)</th>
-                                <th style="width:7%; text-align:center;">தெரியும்</th>
-                                <th style="width:7%; text-align:center;">தேர்வு [★]</th>
+                                <th style="width:21%;">ரிஷியின் பெயர் (Name)</th>
+                                <th style="width:15%;">மரபு (Category)</th>
+                                <th style="width:48%;">மகத்தான பங்களிப்பு (Key Legacy)</th>
+                                <th style="width:6%; text-align:center;">தெரியும்</th>
+                                <th style="width:6%; text-align:center;">தேர்வு [★]</th>
                             </tr>
                         </thead>
                         <tbody>
         <tr>
             <td style="text-align:center; font-weight:bold;">26</td>
-            <td><strong>மைத்ரேயி</strong><br><small style="color:#444;">Maitreyi</small></td>
+            <td><strong>மைத்ரேயி</strong> <small style="color:#444;">(Maitreyi)</small></td>
             <td><span class="annex-cat-badge">உபநிடத ஞானத்தாய்</span></td>
-            <td>“எது என்னை அமரத்துவம் ஆக்காதோ, அதை வைத்து நான் என்ன செய்வேன்?” என்று கணவரிடம் ஞானம் கேட்டவர்<br><small style="color:#555;">Asked Yajnavalkya: What shall I do with wealth if it cannot grant immortality?</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>“எது என்னை அமரத்துவம் ஆக்காதோ, அதை வைத்து நான் என்ன செய்வேன்?” என்று கணவரிடம் ஞானம் கேட்டவர் <small style="color:#555;">&bull; Asked Yajnavalkya: What shall I do with wealth if it cannot grant immortality?</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">27</td>
-            <td><strong>லோபமுத்திரை</strong><br><small style="color:#444;">Lopamudra</small></td>
+            <td><strong>லோபமுத்திரை</strong> <small style="color:#444;">(Lopamudra)</small></td>
             <td><span class="annex-cat-badge">வேத ரிஷிகை / அகஸ்திய பத்தினி</span></td>
-            <td>ரிக்வேத சூக்தங்களை அருளியவர், அகத்தியருக்கு லலிதா தத்துவத்தில் உறுதுணையாய் நின்றவர்<br><small style="color:#555;">Composer of Rigvedic hymns, co-exponent of Sri Vidya with Agastya</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>ரிக்வேத சூக்தங்களை அருளியவர், அகத்தியருக்கு லலிதா தத்துவத்தில் உறுதுணையாய் நின்றவர் <small style="color:#555;">&bull; Composer of Rigvedic hymns, co-exponent of Sri Vidya with Agastya</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">28</td>
-            <td><strong>கோஷா</strong><br><small style="color:#444;">Ghosha</small></td>
+            <td><strong>கோஷா</strong> <small style="color:#444;">(Ghosha)</small></td>
             <td><span class="annex-cat-badge">ரிக்வேத ரிஷிகை</span></td>
-            <td>தொழுநோயால் துன்புற்று அஸ்வினி தேவர்களைப் போற்றிப் பாடி குணம் பெற்று வேத சூக்தங்களை அருளியவர்<br><small style="color:#555;">Healed by Ashvins through prayer; composer of Rigvedic hymns</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>தொழுநோயால் துன்புற்று அஸ்வினி தேவர்களைப் போற்றிப் பாடி குணம் பெற்று வேத சூக்தங்களை அருளியவர் <small style="color:#555;">&bull; Healed by Ashvins through prayer; composer of Rigvedic hymns</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">29</td>
-            <td><strong>வாகாம்பிருணி</strong><br><small style="color:#444;">Vagambhrini</small></td>
+            <td><strong>வாகாம்பிருணி</strong> <small style="color:#444;">(Vagambhrini)</small></td>
             <td><span class="annex-cat-badge">தேவி சூக்த தரிசினி</span></td>
-            <td>ரிக்வேத 10-ஆம் மண்டலத்தின் மாபெரும் “தேவி சூக்தத்தை” அருளிய அம்பிருண முனிவரின் மகள்<br><small style="color:#555;">Composer of sublime Devi Suktam: I am the Queen, the gatherer of treasures</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>ரிக்வேத 10-ஆம் மண்டலத்தின் மாபெரும் “தேவி சூக்தத்தை” அருளிய அம்பிருண முனிவரின் மகள் <small style="color:#555;">&bull; Composer of sublime Devi Suktam: I am the Queen, the gatherer of treasures</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">30</td>
-            <td><strong>யாக்ஞவல்கியர்</strong><br><small style="color:#444;">Yajnavalkya</small></td>
+            <td><strong>யாக்ஞவல்கியர்</strong> <small style="color:#444;">(Yajnavalkya)</small></td>
             <td><span class="annex-cat-badge">சுக்கில யஜுர்வேத மூலவர் / உபநிடத சக்கரவர்த்தி</span></td>
-            <td>பிருஹதாரண்யக உபநிடத ஆசிரியர், யாக்ஞவல்கிய ஸ்மிருதி, சூரிய பகவானிடமிருந்து வேதம் பெற்றவர்<br><small style="color:#555;">Brihadaranyaka Upanishad, Shukla Yajurveda, Yajnavalkya Smriti</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>பிருஹதாரண்யக உபநிடத ஆசிரியர், யாக்ஞவல்கிய ஸ்மிருதி, சூரிய பகவானிடமிருந்து வேதம் பெற்றவர் <small style="color:#555;">&bull; Brihadaranyaka Upanishad, Shukla Yajurveda, Yajnavalkya Smriti</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">31</td>
-            <td><strong>உத்தாலக ஆருணி</strong><br><small style="color:#444;">Uddalaka Aruni</small></td>
+            <td><strong>உத்தாலக ஆருணி</strong> <small style="color:#444;">(Uddalaka Aruni)</small></td>
             <td><span class="annex-cat-badge">தத்துவமசி போதகர்</span></td>
-            <td>சாந்தோக்ய உபநிடதத்தில் தன் மகன் சுவேதகேதுவுக்கு “தத்துவமசி” (நீயே அதுவாய் இருக்கிறாய்) உபதேசித்தவர்<br><small style="color:#555;">Chandogya teacher who revealed "Tat Tvam Asi" using the banyan seed and salt water</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>சாந்தோக்ய உபநிடதத்தில் தன் மகன் சுவேதகேதுவுக்கு “தத்துவமசி” (நீயே அதுவாய் இருக்கிறாய்) உபதேசித்தவர் <small style="color:#555;">&bull; Chandogya teacher who revealed "Tat Tvam Asi" using the banyan seed and salt water</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">32</td>
-            <td><strong>பிப்பலாதர்</strong><br><small style="color:#444;">Pippalada</small></td>
+            <td><strong>பிப்பலாதர்</strong> <small style="color:#444;">(Pippalada)</small></td>
             <td><span class="annex-cat-badge">பிரஸ்ன உபநிடத ஆசிரியர்</span></td>
-            <td>ஆறு சீடர்களின் ஆழமான கேள்விகளுக்கு விடையளித்து பிரஸ்ன உபநிடதத்தை அருளிய அதர்வண வேத முனிவர்<br><small style="color:#555;">Answered the 6 profound inquiries on Prana and Creation in Prashna Upanishad</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>ஆறு சீடர்களின் ஆழமான கேள்விகளுக்கு விடையளித்து பிரஸ்ன உபநிடதத்தை அருளிய அதர்வண வேத முனிவர் <small style="color:#555;">&bull; Answered the 6 profound inquiries on Prana and Creation in Prashna Upanishad</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">33</td>
-            <td><strong>சத்தியகாம ஜாபாலர்</strong><br><small style="color:#444;">Satyakama Jabala</small></td>
+            <td><strong>சத்தியகாம ஜாபாலர்</strong> <small style="color:#444;">(Satyakama Jabala)</small></td>
             <td><span class="annex-cat-badge">உண்மையே பிறப்பின் அடையாளம்</span></td>
-            <td>தன் தாய் ஜாபாலாவின் உண்மைச் சொல்லையே அடையாளமாகக் கொண்டு கௌதமரிடம் தீட்சை பெற்ற மாபெரும் ஞானி<br><small style="color:#555;">Accepted by Sage Gautama purely for his mother's pristine truthfulness</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>தன் தாய் ஜாபாலாவின் உண்மைச் சொல்லையே அடையாளமாகக் கொண்டு கௌதமரிடம் தீட்சை பெற்ற மாபெரும் ஞானி <small style="color:#555;">&bull; Accepted by Sage Gautama purely for his mother's pristine truthfulness</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">34</td>
-            <td><strong>நசிகேதன்</strong><br><small style="color:#444;">Nachiketa</small></td>
+            <td><strong>நசிகேதன்</strong> <small style="color:#444;">(Nachiketa)</small></td>
             <td><span class="annex-cat-badge">வைராக்கிய இளைஞர்</span></td>
-            <td>மூன்றாவது வரமாக பூலோக செல்வங்களை மறுத்து ஆத்ம ஞானத்தை மட்டுமே கேட்ட வைராக்கிய சிகரம்<br><small style="color:#555;">Spurned all earthly riches to seek the single knowledge of the Self</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>மூன்றாவது வரமாக பூலோக செல்வங்களை மறுத்து ஆத்ம ஞானத்தை மட்டுமே கேட்ட வைராக்கிய சிகரம் <small style="color:#555;">&bull; Spurned all earthly riches to seek the single knowledge of the Self</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">35</td>
-            <td><strong>பரத முனிவர்</strong><br><small style="color:#444;">Bharata Muni</small></td>
+            <td><strong>பரத முனிவர்</strong> <small style="color:#444;">(Bharata Muni)</small></td>
             <td><span class="annex-cat-badge">நாட்டிய சாஸ்திர தந்தை</span></td>
-            <td>நாட்டிய சாஸ்திரம் (36 அத்தியாயங்கள், ரஸ தத்துவம்), சங்கீதம், நாடகம், நடனத்தின் மூலவேர்<br><small style="color:#555;">Author of Natyashastra, foundational codifier of 9 Rasas, dance and theater</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>நாட்டிய சாஸ்திரம் (36 அத்தியாயங்கள், ரஸ தத்துவம்), சங்கீதம், நாடகம், நடனத்தின் மூலவேர் <small style="color:#555;">&bull; Author of Natyashastra, foundational codifier of 9 Rasas, dance and theater</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">36</td>
-            <td><strong>சரகர்</strong><br><small style="color:#444;">Charaka</small></td>
+            <td><strong>சரகர்</strong> <small style="color:#444;">(Charaka)</small></td>
             <td><span class="annex-cat-badge">ஆயுர்வேத தந்தை</span></td>
-            <td>சரக சம்ஹிதை (மருத்துவம், நோய்த்தடுப்பு, உணவுமுறை, மனநலம், வாத-பித்த-கப சமநிலை)<br><small style="color:#555;">Charaka Samhita, fundamental treatise on internal medicine and preventive health</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>சரக சம்ஹிதை (மருத்துவம், நோய்த்தடுப்பு, உணவுமுறை, மனநலம், வாத-பித்த-கப சமநிலை) <small style="color:#555;">&bull; Charaka Samhita, fundamental treatise on internal medicine and preventive health</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">37</td>
-            <td><strong>சுஸ்ருதர்</strong><br><small style="color:#444;">Sushruta</small></td>
+            <td><strong>சுஸ்ருதர்</strong> <small style="color:#444;">(Sushruta)</small></td>
             <td><span class="annex-cat-badge">அறுவை சிகிச்சை தந்தை</span></td>
-            <td>சுஸ்ருத சம்ஹிதை, பிளாஸ்டிக் சர்ஜரி, கண் புரை அறுவை சிகிச்சை, 120-க்கும் மேற்பட்ட அறுவைசிகிச்சைக் கருவிகள்<br><small style="color:#555;">Sushruta Samhita, pioneer of plastic surgery, cataract removal & 120 surgical tools</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>சுஸ்ருத சம்ஹிதை, பிளாஸ்டிக் சர்ஜரி, கண் புரை அறுவை சிகிச்சை, 120-க்கும் மேற்பட்ட அறுவைசிகிச்சைக் கருவிகள் <small style="color:#555;">&bull; Sushruta Samhita, pioneer of plastic surgery, cataract removal & 120 surgical tools</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">38</td>
-            <td><strong>பாணினி</strong><br><small style="color:#444;">Panini</small></td>
+            <td><strong>பாணினி</strong> <small style="color:#444;">(Panini)</small></td>
             <td><span class="annex-cat-badge">சமஸ்கிருத இலக்கண மேதை</span></td>
-            <td>அஷ்டாத்யாயி (3,959 சூத்திரங்கள்), உலகின் முதல் முறையான கணினி-ஒப்பற்ற மொழி இலக்கண அமைப்பு<br><small style="color:#555;">Ashtadhyayi, first generative formal grammar system in human history</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>அஷ்டாத்யாயி (3,959 சூத்திரங்கள்), உலகின் முதல் முறையான கணினி-ஒப்பற்ற மொழி இலக்கண அமைப்பு <small style="color:#555;">&bull; Ashtadhyayi, first generative formal grammar system in human history</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">39</td>
-            <td><strong>கணாதர் (உலூகர்)</strong><br><small style="color:#444;">Kanada (Kashyapa)</small></td>
+            <td><strong>கணாதர் (உலூகர்)</strong> <small style="color:#444;">(Kanada (Kashyapa))</small></td>
             <td><span class="annex-cat-badge">அணு தத்துவ ஆதி தந்தை</span></td>
-            <td>வைசேஷிக சூத்திரங்கள்; உலகம் முழுவதும் “பரமாணு”க்களால் (அணுக்கள்) ஆனது எனக் கண்டறிந்தவர்<br><small style="color:#555;">Vaisheshika Sutras, propounded that all matter is composed of indivisible atoms (Paramanu)</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>வைசேஷிக சூத்திரங்கள்; உலகம் முழுவதும் “பரமாணு”க்களால் (அணுக்கள்) ஆனது எனக் கண்டறிந்தவர் <small style="color:#555;">&bull; Vaisheshika Sutras, propounded that all matter is composed of indivisible atoms (Paramanu)</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">40</td>
-            <td><strong>ஆரியபட்டர்</strong><br><small style="color:#444;">Aryabhata</small></td>
+            <td><strong>ஆரியபட்டர்</strong> <small style="color:#444;">(Aryabhata)</small></td>
             <td><span class="annex-cat-badge">கணிதம் மற்றும் வானியல் மேதை</span></td>
-            <td>ஆரியபட்டியம், பூமி தன் அச்சில் சுழல்கிறது எனக் கண்டறிந்தவர், பூஜ்ஜியம் மற்றும் பை (π) மதிப்பு<br><small style="color:#555;">Aryabhatiya, propounded Earth rotates on its axis, value of Pi and zero algebra</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>ஆரியபட்டியம், பூமி தன் அச்சில் சுழல்கிறது எனக் கண்டறிந்தவர், பூஜ்ஜியம் மற்றும் பை (π) மதிப்பு <small style="color:#555;">&bull; Aryabhatiya, propounded Earth rotates on its axis, value of Pi and zero algebra</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">41</td>
-            <td><strong>திருமூலர்</strong><br><small style="color:#444;">Thirumoolar</small></td>
+            <td><strong>திருமூலர்</strong> <small style="color:#444;">(Thirumoolar)</small></td>
             <td><span class="annex-cat-badge">தமிழ் சித்தர் / 63 நாயன்மார்</span></td>
-            <td>திருமந்திரம் (3000 பாடல்கள்), “ஒன்றே குலமும் ஒருவனே தேவனும்”, “அன்பே சிவம்”, காயகல்ப நெறி<br><small style="color:#555;">Thirumandhiram (3000 verses), "God is Love", Kaya Kalpa, Ashtanga Yoga in Tamil</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>திருமந்திரம் (3000 பாடல்கள்), “ஒன்றே குலமும் ஒருவனே தேவனும்”, “அன்பே சிவம்”, காயகல்ப நெறி <small style="color:#555;">&bull; Thirumandhiram (3000 verses), "God is Love", Kaya Kalpa, Ashtanga Yoga in Tamil</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">42</td>
-            <td><strong>போகர்</strong><br><small style="color:#444;">Bogar</small></td>
+            <td><strong>போகர்</strong> <small style="color:#444;">(Bogar)</small></td>
             <td><span class="annex-cat-badge">நவபாஷாண சித்தர்</span></td>
-            <td>பழனி முருகன் நவபாஷாண சிலையை வடித்தவர், போகர் 7000 (சப்த காண்டம்), ரசவாதம், சீனப் பயணம்<br><small style="color:#555;">Created the miraculous Navapashana Murti at Palani, Bogar 7000, Alchemy</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>பழனி முருகன் நவபாஷாண சிலையை வடித்தவர், போகர் 7000 (சப்த காண்டம்), ரசவாதம், சீனப் பயணம் <small style="color:#555;">&bull; Created the miraculous Navapashana Murti at Palani, Bogar 7000, Alchemy</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">43</td>
-            <td><strong>தன்வந்திரி சித்தர்</strong><br><small style="color:#444;">Dhanvantari Siddhar</small></td>
+            <td><strong>தன்வந்திரி சித்தர்</strong> <small style="color:#444;">(Dhanvantari Siddhar)</small></td>
             <td><span class="annex-cat-badge">வைத்திய சக்கரவர்த்தி</span></td>
-            <td>வைத்தீஸ்வரன் கோயில் சந்நிதியில் ஜீவசமாதி கொண்டவர், சகல ரோக நிவாரணி மூலிகையாளர்<br><small style="color:#555;">Enshrined at Vaitheeswaran Koil, supreme patron of holistic healing</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>வைத்தீஸ்வரன் கோயில் சந்நிதியில் ஜீவசமாதி கொண்டவர், சகல ரோக நிவாரணி மூலிகையாளர் <small style="color:#555;">&bull; Enshrined at Vaitheeswaran Koil, supreme patron of holistic healing</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">44</td>
-            <td><strong>பதஞ்சலி முனிவர்</strong><br><small style="color:#444;">Patanjali</small></td>
+            <td><strong>பதஞ்சலி முனிவர்</strong> <small style="color:#444;">(Patanjali)</small></td>
             <td><span class="annex-cat-badge">யோக சூத்திர தந்தை / வியாகரணம்</span></td>
-            <td>யோக சூத்திரம் (196 சூத்திரங்கள், அஷ்டாங்க யோகம்), மகாபாஷ்யம், சிதம்பரம் நடராஜர் தரிசனம்<br><small style="color:#555;">Yoga Sutras (Ashtanga Yoga), Mahabhashya (Grammar), Nataraja devotee at Chidambaram</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>யோக சூத்திரம் (196 சூத்திரங்கள், அஷ்டாங்க யோகம்), மகாபாஷ்யம், சிதம்பரம் நடராஜர் தரிசனம் <small style="color:#555;">&bull; Yoga Sutras (Ashtanga Yoga), Mahabhashya (Grammar), Nataraja devotee at Chidambaram</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">45</td>
-            <td><strong>ஔவையார்</strong><br><small style="color:#444;">Avvaiyar</small></td>
+            <td><strong>ஔவையார்</strong> <small style="color:#444;">(Avvaiyar)</small></td>
             <td><span class="annex-cat-badge">ஞான மூதாட்டி / யோக சாதகி</span></td>
-            <td>விநாயகர் அகவல் (குண்டலினி யோக ரகசியம்), ஆத்திசூடி, கொன்றைவேந்தன், மூதுரை அருளிய ஞானத் தாய்<br><small style="color:#555;">Vinayagar Agaval (Kundalini Yoga manual), Aathichudi, ethical bedrock of Tamil Nadu</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>விநாயகர் அகவல் (குண்டலினி யோக ரகசியம்), ஆத்திசூடி, கொன்றைவேந்தன், மூதுரை அருளிய ஞானத் தாய் <small style="color:#555;">&bull; Vinayagar Agaval (Kundalini Yoga manual), Aathichudi, ethical bedrock of Tamil Nadu</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">46</td>
-            <td><strong>தொல்காப்பியர்</strong><br><small style="color:#444;">Tholkappiyar</small></td>
+            <td><strong>தொல்காப்பியர்</strong> <small style="color:#444;">(Tholkappiyar)</small></td>
             <td><span class="annex-cat-badge">முதல் தமிழ் இலக்கண ஆசிரியர்</span></td>
-            <td>தொல்காப்பியம் (எழுத்து, சொல், பொருள்), அகத்தியரின் முதன்மைச் சீடர், தமிழின் தொல் வழிகாட்டி<br><small style="color:#555;">Tholkappiyam, comprehensive guide to Tamil orthography, grammar and social ethics</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>தொல்காப்பியம் (எழுத்து, சொல், பொருள்), அகத்தியரின் முதன்மைச் சீடர், தமிழின் தொல் வழிகாட்டி <small style="color:#555;">&bull; Tholkappiyam, comprehensive guide to Tamil orthography, grammar and social ethics</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">47</td>
-            <td><strong>திருவள்ளுவர்</strong><br><small style="color:#444;">Thiruvalluvar</small></td>
+            <td><strong>திருவள்ளுவர்</strong> <small style="color:#444;">(Thiruvalluvar)</small></td>
             <td><span class="annex-cat-badge">தெய்வப் புலவர் / அறநெறி முனிவர்</span></td>
-            <td>திருக்குறள் (1330 குறள்கள் - அறம், பொருள், இன்பம்), உலகப் பொதுமறை அருளிய முனிவர்<br><small style="color:#555;">Thirukkural (1330 couplets), universal manual of dharma, governance and personal integrity</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>திருக்குறள் (1330 குறள்கள் - அறம், பொருள், இன்பம்), உலகப் பொதுமறை அருளிய முனிவர் <small style="color:#555;">&bull; Thirukkural (1330 couplets), universal manual of dharma, governance and personal integrity</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">48</td>
-            <td><strong>வள்ளலார் (இராமலிங்க அடிகளார்)</strong><br><small style="color:#444;">Vallalar (Ramalinga Adigal)</small></td>
+            <td><strong>வள்ளலார் (இராமலிங்க அடிகளார்)</strong> <small style="color:#444;">(Vallalar (Ramalinga Adigal))</small></td>
             <td><span class="annex-cat-badge">திருவருட்பா / ஜீவகாருண்ய முனிவர்</span></td>
-            <td>திருவருட்பா, ஜீவகாருண்ய ஒழுக்கம், மனுமுறை கண்ட வாசகம் (44 பாவங்கள்), வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய கருணை வள்ளல்<br><small style="color:#555;">Thiruvarutpa, Jivakarunya Olukkam, Manu Murai Kanda Vasagam (44 Sins Warning), Radiant Light Avatar</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>திருவருட்பா, ஜீவகாருண்ய ஒழுக்கம், மனுமுறை கண்ட வாசகம் (44 பாவங்கள்), வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய கருணை வள்ளல் <small style="color:#555;">&bull; Thiruvarutpa, Jivakarunya Olukkam, Manu Murai Kanda Vasagam (44 Sins Warning), Radiant Light Avatar</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">49</td>
-            <td><strong>ஆதி சங்கராச்சாரியர்</strong><br><small style="color:#444;">Adi Shankaracharya</small></td>
+            <td><strong>ஆதி சங்கராச்சாரியர்</strong> <small style="color:#444;">(Adi Shankaracharya)</small></td>
             <td><span class="annex-cat-badge">அத்வைத ஸ்தாபகர் / ஜகத்குரு</span></td>
-            <td>பிரஸ்தானத்ரய பாஷ்யங்கள் (உபநிடதங்கள், கீதை, பிரம்ம சூத்திரம்), பாரதத்தின் 4 திசைகளிலும் 4 ஆம்நாய பீடங்கள் அமைத்தவர்<br><small style="color:#555;">Bhashyakara on Upanishads, Gita, Brahma Sutras; founded 4 cardinal Peethams across Bharatam</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>பிரஸ்தானத்ரய பாஷ்யங்கள் (உபநிடதங்கள், கீதை, பிரம்ம சூத்திரம்), பாரதத்தின் 4 திசைகளிலும் 4 ஆம்நாய பீடங்கள் அமைத்தவர் <small style="color:#555;">&bull; Bhashyakara on Upanishads, Gita, Brahma Sutras; founded 4 cardinal Peethams across Bharatam</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr>
         <tr>
             <td style="text-align:center; font-weight:bold;">50</td>
-            <td><strong>மாணிக்கவாசகர்</strong><br><small style="color:#444;">Manikkavacakar</small></td>
+            <td><strong>மாணிக்கவாசகர்</strong> <small style="color:#444;">(Manikkavacakar)</small></td>
             <td><span class="annex-cat-badge">சிவபுராணம் / திருவாசக முனிவர்</span></td>
-            <td>திருவாசகம், சிவபுராணம் (“புல்லாகிப் பூடாய்...”), “திருவாசகத்துக்கு உருகார் ஒரு வாசகத்துக்கும் உருகார்”<br><small style="color:#555;">Author of Thiruvasagam & Shiva Puranam ("Pullagi Poodai..."), voice of sublime melt in the Divine</small></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
-            <td style="text-align:center;"><input type="checkbox" style="transform:scale(1.1);"></td>
+            <td>திருவாசகம், சிவபுராணம் (“புல்லாகிப் பூடாய்...”), “திருவாசகத்துக்கு உருகார் ஒரு வாசகத்துக்கும் உருகார்” <small style="color:#555;">&bull; Author of Thiruvasagam & Shiva Puranam ("Pullagi Poodai..."), voice of sublime melt in the Divine</small></td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
+            <td style="text-align:center; font-size:0.95em;">&#9744;</td>
         </tr></tbody>
                     </table>
                 </div>
