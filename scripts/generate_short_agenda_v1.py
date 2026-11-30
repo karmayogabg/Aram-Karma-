@@ -1087,7 +1087,7 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
         /* PRINT STYLES (FULL, 1-PAGE AGENDA, 1-PAGER TAKEAWAY, 2-PAGE RISHI) */
         /* ============================================================== */
         @media print {
-            @page { size: A4 portrait; margin: 8mm; }
+            @page { size: A4 portrait; margin: 6mm; }
             .navbar, .sticky-agenda-wrap, .btn-nav, .timer-strip, .btn-timer, .rishi-toolbar,
             .category-pill-group, #ego-input, .search-input-box, #picked-rishis-display,
             .star-action-btns, button, a.btn-timer, .nav-actions, .no-print, .print-edition-bar,
@@ -1131,36 +1131,44 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
             .rishi-list-scroll { max-height: none !important; overflow: visible !important; display: block !important; }
 
             .annexures-hub { border-top: 2px solid #000 !important; padding: 8px 0 !important; page-break-before: always !important; break-before: page !important; }
-            .annexure-box { border: 1.5px solid #000 !important; background: #fff !important; page-break-before: always !important; break-before: page !important; padding: 10px !important; margin: 6px 0 !important; }
+            .annexure-box { border: 1.5px solid #000 !important; background: #fff !important; page-break-before: always !important; break-before: page !important; padding: 8px 10px !important; margin: 0 !important; }
+            .annexure-header { margin-bottom: 6px !important; padding-bottom: 4px !important; }
+            .annexure-title { font-size: 10.5pt !important; margin-top: 2px !important; }
             #annexure-1 { page-break-before: auto !important; break-before: auto !important; }
 
-            /* EXACT 2-PAGE FRONT & BACK RISHI ANNEXURE (25 per page) */
-            #annexure-5 { padding: 4px 6px !important; margin: 0 !important; }
-            #annexure-5 .annexure-header { margin-bottom: 4px !important; padding-bottom: 4px !important; }
-            #annexure-5 .annexure-title { font-size: 9.5pt !important; margin-top: 2px !important; }
-            #annexure-5 .annexure-tag { font-size: 6.5pt !important; padding: 1px 6px !important; }
-            .rishi-page-label { font-size: 6.5pt !important; padding: 1px 6px !important; margin: 2px 0 3px 0 !important; }
+            /* EXACT 2-PAGE FRONT & BACK RISHI ANNEXURE (25 per page, fits A4 & US Letter) */
+            #annexure-5 { padding: 2px 4px !important; margin: 0 !important; }
+            #annexure-5 .annexure-header { margin-bottom: 3px !important; padding-bottom: 2px !important; }
+            #annexure-5 .annexure-title { font-size: 9pt !important; margin-top: 1px !important; display: inline !important; margin-left: 6px !important; }
+            #annexure-5 .annexure-tag { font-size: 6pt !important; padding: 1px 5px !important; }
+            .rishi-page-label { font-size: 6pt !important; padding: 1px 6px !important; margin: 1px 0 2px 0 !important; }
             .rishi-page-sheet { page-break-inside: auto !important; break-inside: auto !important; }
             .rishi-page-1 { page-break-after: always !important; break-after: page !important; }
-            .rishi-annex-table { width: 100% !important; border-collapse: collapse !important; table-layout: fixed !important; font-size: 5.8pt !important; line-height: 1.12 !important; }
+            .rishi-annex-table { width: 100% !important; border-collapse: collapse !important; table-layout: fixed !important; font-size: 5.5pt !important; line-height: 1.1 !important; }
             .rishi-annex-table thead { display: table-header-group !important; }
             .rishi-annex-table tr { page-break-inside: avoid !important; break-inside: avoid !important; }
             .rishi-annex-table th, .rishi-annex-table td {
-                border: 1px solid #555 !important; padding: 1.5px 3px !important; color: #000 !important; background: #fff !important;
+                border: 1px solid #555 !important; padding: 1.2px 3px !important; color: #000 !important; background: #fff !important;
                 word-wrap: break-word !important;
             }
-            .rishi-annex-table th { background: #e8e8e8 !important; font-weight: bold !important; font-size: 6pt !important; }
-            .rishi-annex-table small { font-size: 5.3pt !important; color: #333 !important; }
-            .rishi-annex-table .annex-cat-badge { font-size: 5.2pt !important; padding: 0 2px !important; background: #eee !important; color: #000 !important; border: 1px solid #aaa !important; }
+            .rishi-annex-table th { background: #e8e8e8 !important; font-weight: bold !important; font-size: 5.8pt !important; }
+            .rishi-annex-table small { font-size: 5.1pt !important; color: #333 !important; }
+            .rishi-annex-table .annex-cat-badge { font-size: 5pt !important; padding: 0 2px !important; background: #eee !important; color: #000 !important; border: 1px solid #aaa !important; }
 
-            /* 1-Pager Takeaway Sheet */
-            #annexure-10 { padding: 8px !important; }
-            #annexure-10 .annexure-header { margin-bottom: 6px !important; padding-bottom: 4px !important; }
-            #annexure-10 .annexure-title { font-size: 10pt !important; margin-top: 2px !important; }
-            .one-pager-sheet { border: 2px solid #000 !important; background: #fff !important; color: #000 !important; padding: 10px 12px !important; page-break-inside: avoid !important; break-inside: avoid !important; }
-            .one-pager-grid-2 { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 6px !important; margin-bottom: 6px !important; }
-            .one-pager-karma-strip { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 5px !important; margin-bottom: 6px !important; }
-            .one-pager-box, .one-pager-karma-pill { background: #fff !important; border: 1px solid #444 !important; color: #000 !important; padding: 6px 8px !important; font-size: 7.4pt !important; line-height: 1.3 !important; }
+            /* 1-Pager Takeaway Sheet (Fits strictly on 1 page for both A4 & US Letter) */
+            #annexure-10 { padding: 2px !important; border: none !important; }
+            #annexure-10 .annexure-header { margin-bottom: 4px !important; padding-bottom: 3px !important; }
+            #annexure-10 .annexure-title { font-size: 9pt !important; margin-top: 1px !important; display: inline !important; margin-left: 6px !important; }
+            #annexure-10 .annexure-tag { font-size: 6.5pt !important; padding: 1px 6px !important; }
+            .one-pager-sheet { border: 2px solid #000 !important; background: #fff !important; color: #000 !important; padding: 7px 9px !important; margin: 0 !important; page-break-inside: avoid !important; break-inside: avoid !important; }
+            .one-pager-header { border-bottom: 1.5px solid #000 !important; padding-bottom: 3px !important; margin-bottom: 5px !important; }
+            .one-pager-header h3 { font-size: 10pt !important; line-height: 1.2 !important; margin: 2px 0 !important; }
+            .one-pager-header div { font-size: 6.4pt !important; line-height: 1.2 !important; }
+            .one-pager-grid-2 { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 5px !important; margin-bottom: 5px !important; }
+            .one-pager-karma-strip { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 4px !important; margin-bottom: 5px !important; }
+            .one-pager-box, .one-pager-karma-pill { background: #fff !important; border: 1px solid #444 !important; color: #000 !important; padding: 4px 6px !important; font-size: 6.7pt !important; line-height: 1.22 !important; }
+            .one-pager-box p, .one-pager-box div, .one-pager-box span, .one-pager-box small { font-size: 6.6pt !important; line-height: 1.24 !important; }
+            .one-pager-box h4 { color: #000 !important; font-size: 7.5pt !important; margin-bottom: 2px !important; border-bottom: 1px solid #ccc !important; padding-bottom: 2px !important; }
 
             /* Targeted Print Modes */
             body.print-takeaway-only .hero, body.print-takeaway-only .page-footer,
@@ -1185,8 +1193,14 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
             body.print-agenda-only .hero-quote, body.print-agenda-only .hero-badge-wrap,
             body.print-agenda-only .agenda-table-header-wrap a { display: none !important; }
             body.print-agenda-only .hero { padding: 0 !important; }
-            body.print-agenda-only .hero-title { font-size: 1rem !important; margin-bottom: 4px !important; }
-            body.print-agenda-only .agenda-master-table th, body.print-agenda-only .agenda-master-table td { padding: 3px 5px !important; font-size: 6.5pt !important; line-height: 1.2 !important; }
+            body.print-agenda-only .hero-title { font-size: 0.96rem !important; margin-bottom: 3px !important; line-height: 1.18 !important; }
+            body.print-agenda-only .agenda-table-card { padding: 5px !important; margin: 0 !important; border: 1.5px solid #000 !important; }
+            body.print-agenda-only .agenda-table-header-wrap { margin-bottom: 3px !important; }
+            body.print-agenda-only .agenda-table-title { font-size: 8.6pt !important; }
+            body.print-agenda-only .agenda-master-table th, body.print-agenda-only .agenda-master-table td { padding: 2.5px 4px !important; font-size: 6.1pt !important; line-height: 1.16 !important; }
+            body.print-agenda-only .agenda-master-table h4 { font-size: 6.8pt !important; margin-top: 1px !important; }
+            body.print-agenda-only .activity-bullet { margin-bottom: 2px !important; font-size: 6pt !important; }
+            body.print-agenda-only .session-badge-tag, body.print-agenda-only .time-pill-tag, body.print-agenda-only .annex-ref-pill { font-size: 5.6pt !important; padding: 1px 3px !important; margin-bottom: 1px !important; }
 
             * { box-shadow: none !important; text-shadow: none !important; }
         }

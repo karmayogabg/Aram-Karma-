@@ -1338,7 +1338,7 @@ def build_html(rishis, rishi_rows_html, rishis_json_str, printable_mode=False, b
         @media print {{
             @page {{
                 size: A4 portrait;
-                margin: 10mm;
+                margin: 6mm;
             }}
             .navbar, .sticky-agenda-wrap, .btn-nav, .timer-strip, .btn-timer, .rishi-toolbar,
             .category-pill-group, #ego-input, .search-input-box, #picked-rishis-display,
@@ -1612,8 +1612,8 @@ def build_html(rishis, rishi_rows_html, rishis_json_str, printable_mode=False, b
                 break-before: page !important;
                 page-break-inside: auto !important;
                 break-inside: auto !important;
-                margin: 10px 0 !important;
-                padding: 12px !important;
+                margin: 0 !important;
+                padding: 8px 10px !important;
             }}
             #annexure-1 {{
                 page-break-before: auto !important;
@@ -1624,6 +1624,12 @@ def build_html(rishis, rishi_rows_html, rishis_json_str, printable_mode=False, b
                 break-inside: avoid !important;
                 page-break-after: avoid !important;
                 break-after: avoid !important;
+                margin-bottom: 6px !important;
+                padding-bottom: 5px !important;
+            }}
+            .annexure-title {{
+                font-size: 10.5pt !important;
+                margin-top: 2px !important;
             }}
             .annexure-tag {{
                 background: #ddd !important;
@@ -1657,55 +1663,76 @@ def build_html(rishis, rishi_rows_html, rishis_json_str, printable_mode=False, b
                 background: #e6e6e6 !important;
             }}
 
-            /* One-Pager Takeaway Formatting */
+            /* One-Pager Takeaway Formatting (Fits strictly on 1 page for both A4 & US Letter) */
             #annexure-9 {{
-                padding: 8px !important;
+                padding: 2px !important;
+                border: none !important;
             }}
             #annexure-9 .annexure-header {{
-                margin-bottom: 6px !important;
-                padding-bottom: 4px !important;
+                margin-bottom: 4px !important;
+                padding-bottom: 3px !important;
             }}
             #annexure-9 .annexure-title {{
-                font-size: 10pt !important;
-                margin-top: 2px !important;
+                font-size: 9pt !important;
+                margin-top: 1px !important;
+                display: inline !important;
+                margin-left: 6px !important;
+            }}
+            #annexure-9 .annexure-tag {{
+                font-size: 6.5pt !important;
+                padding: 1px 6px !important;
             }}
             .one-pager-sheet {{
-                border: 2.5px solid #000 !important;
+                border: 2px solid #000 !important;
                 background: #fff !important;
                 color: #000 !important;
-                padding: 12px 14px !important;
+                padding: 7px 9px !important;
                 margin: 0 !important;
                 page-break-inside: avoid !important;
+                break-inside: avoid !important;
             }}
             .one-pager-header {{
-                border-bottom: 2px solid #000 !important;
-                padding-bottom: 6px !important;
-                margin-bottom: 8px !important;
+                border-bottom: 1.5px solid #000 !important;
+                padding-bottom: 3px !important;
+                margin-bottom: 5px !important;
+            }}
+            .one-pager-header h3 {{
+                font-size: 10pt !important;
+                line-height: 1.2 !important;
+                margin: 2px 0 !important;
+            }}
+            .one-pager-header div {{
+                font-size: 6.4pt !important;
+                line-height: 1.2 !important;
             }}
             .one-pager-grid-2 {{
                 display: grid !important;
                 grid-template-columns: 1fr 1fr !important;
-                gap: 8px !important;
-                margin-bottom: 8px !important;
+                gap: 5px !important;
+                margin-bottom: 5px !important;
             }}
             .one-pager-karma-strip {{
                 display: grid !important;
                 grid-template-columns: repeat(3, 1fr) !important;
-                gap: 6px !important;
-                margin-bottom: 8px !important;
+                gap: 4px !important;
+                margin-bottom: 5px !important;
             }}
             .one-pager-box, .one-pager-karma-pill {{
                 background: #fff !important;
                 border: 1px solid #444 !important;
                 color: #000 !important;
-                padding: 7px 9px !important;
-                font-size: 7.8pt !important;
-                line-height: 1.35 !important;
+                padding: 4px 6px !important;
+                font-size: 6.7pt !important;
+                line-height: 1.22 !important;
+            }}
+            .one-pager-box p, .one-pager-box div, .one-pager-box span, .one-pager-box small {{
+                font-size: 6.6pt !important;
+                line-height: 1.24 !important;
             }}
             .one-pager-box h4 {{
                 color: #000 !important;
-                font-size: 8.6pt !important;
-                margin-bottom: 4px !important;
+                font-size: 7.5pt !important;
+                margin-bottom: 2px !important;
                 border-bottom: 1px solid #ccc !important;
                 padding-bottom: 2px !important;
             }}
