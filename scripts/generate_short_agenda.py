@@ -2821,7 +2821,7 @@ def build_html(rishis, rishi_rows_html, rishis_json_str, printable_mode=False, b
                 <div class="one-pager-sheet" id="one-pager-takeaway">
                     <div class="one-pager-header">
                         <div style="font-size:0.75rem; font-weight:800; letter-spacing:1px; color:var(--saffron-primary);">
-                            அறம் — சனாதன தர்ம 5 மணி நேரப் பயிற்சிப் பட்டறை • அன்றாட வாழ்வியல் கையேடு (ONE-PAGER TAKEAWAY)
+                            Aram Karma Yogam — 5 மணி நேரப் பயிற்சிப் பட்டறை • அன்றாட வாழ்வியல் கையேடு (ONE-PAGER TAKEAWAY)
                         </div>
                         <h3 style="font-family:var(--font-heading); font-size:1.38rem; font-weight:900; margin:4px 0;">
                             “செயல் உடலால்; நோக்கம் மனதால்; பற்றின்மை கர்ம யோகத்தால்!”
