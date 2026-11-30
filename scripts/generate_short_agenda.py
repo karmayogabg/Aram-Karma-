@@ -85,12 +85,12 @@ def get_one_pager_inner_html():
                             </p>
                             <div style="border-top:1px dashed #888; padding-top:6px; font-size:0.81rem; line-height:1.7;">
                                 <strong>✍️ ஈஸ்வர சமர்ப்பண சங்கல்பம் (பற்று நீக்குதல்):</strong><br>
-                                என் மனதை வாட்டும் <strong>அகந்தை / பாராட்டு எதிர்பார்ப்பு / கோபம் / கவலை:</strong>
-                                <div style="border-bottom:1.2px dashed #888; margin:12px 0 8px 0;"></div>
                                 <div>
                                     <strong>“நான்</strong>
                                     <span style="display:inline-block; min-width:140px; border-bottom:1.2px dashed #666; margin:0 4px;">&nbsp;</span>
-                                    <small style="color:var(--text-dim);">(பெயர்)</small>,
+                                    <small style="color:var(--text-dim);">(பெயர்)</small>,<br>
+                                    என் மனதை வாட்டும் <strong>அகந்தை / பாராட்டு எதிர்பார்ப்பு / கோபம் / கவலை:</strong>
+                                    <div style="border-bottom:1.2px dashed #888; margin:12px 0 6px 0;"></div>
                                     <strong>இதை எனது குலதெய்வம் / இஷ்டதெய்வம்</strong>
                                     <span style="display:inline-block; min-width:200px; border-bottom:1.2px dashed #666; margin:0 4px;">&nbsp;</span>
                                     <strong>திருவடிகளில் சமர்ப்பித்து, என் இரு கைகளையும் சேவைக்கு விடுவிக்கிறேன்!”</strong>
@@ -3246,16 +3246,18 @@ def build_html(rishis, rishi_rows_html, rishis_json_str, printable_mode=False, b
 
                 <div class="tear-off-border">
                     <span style="font-size:0.75rem; font-weight:800; color:#ef4444; text-transform:uppercase;">✂️ கத்தரித்து சமர்ப்பண குண்டத்தில் இட / பலூனில் கட்ட வேண்டிய பற்று நீக்கும் சீட்டு</span>
-                    <div style="margin-top:12px; font-size:0.96rem; line-height:2.1;">
-                        <div style="margin-bottom:8px;">
+                    <div style="margin-top:12px; font-size:0.96rem; line-height:2.2;">
+                        <div>
+                            <strong>“நான்</strong>
+                            <span style="display:inline-block; min-width:250px; border-bottom:1.5px dashed #666; margin:0 6px; vertical-align:baseline;">&nbsp;</span>
+                            <small style="color:var(--text-dim);">(பெயர்)</small>,
+                        </div>
+                        <div style="margin-top:6px;">
                             என் மனதை வாட்டும் <strong>அகந்தை / பாராட்டு எதிர்பார்ப்பு / கோபம் / கவலை:</strong>
                             <div style="border-bottom:1.5px dashed #888; margin:20px 0 14px 0;"></div>
                             <div style="border-bottom:1.5px dashed #888; margin:18px 0 12px 0;"></div>
                         </div>
-                        <div style="margin-top:12px; line-height:2.3;">
-                            <strong>“நான்</strong>
-                            <span style="display:inline-block; min-width:250px; border-bottom:1.5px dashed #666; margin:0 6px; vertical-align:baseline;">&nbsp;</span>
-                            <small style="color:var(--text-dim);">(பெயர்)</small>,<br>
+                        <div style="margin-top:8px;">
                             <strong>இதை எனது குலதெய்வம் / இஷ்டதெய்வம்</strong>
                             <span style="display:inline-block; min-width:340px; border-bottom:1.5px dashed #666; margin:0 6px; vertical-align:baseline;">&nbsp;</span>
                             <strong>திருவடிகளில் சமர்ப்பித்து, என் இரு கைகளையும் சேவைக்கு விடுவிக்கிறேன்!”</strong>
