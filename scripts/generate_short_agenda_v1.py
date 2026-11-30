@@ -2580,6 +2580,49 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
                     </p>
                 </div>
 
+                <!-- CHILD EXAMPLE: KULANDAIYUM DEIVAMUM GUNATHAL ONDRU -->
+                <div class="activity-card-large act-theme-violet" id="nishkamya-child-example">
+                    <div class="activity-header">
+                        <div class="activity-title" style="color:#8b5cf6;">
+                            <i data-lucide="smile"></i>
+                            உயர்ந்த எடுத்துக்காட்டு: “குழந்தையும் தெய்வமும் குணத்தால் ஒன்று” (The Child &amp; Nishkamya)
+                        </div>
+                        <span class="karma-badge b-nishkamya">பற்றற்ற செயல் நிலை (Zero Attachment)</span>
+                    </div>
+                    <p style="font-size:0.94rem; line-height:1.75; margin-bottom:10px;">
+                        நிஷ்காம்ய கர்மாவை நமது அன்றாட வாழ்வில் மிக எளிமையாகப் புரிந்துகொள்ள <strong>ஒரு சிறிய குழந்தையைப்</strong> பாருங்கள்!
+                        குழந்தை மணல் வீடு கட்டுகிறது, ஓடி ஆடுகிறது, பொம்மைகளோடு முழு ஈடுபாட்டோடு விளையாடுகிறது — <strong>எல்லாச் செயல்களையும் 100% உற்சாகத்துடன் செய்கிறது!</strong>
+                        ஆனால் அந்த மணல் வீடு கலைந்தாலோ விளையாட்டு முடிந்தாலோ, <em>“நான் இவ்வளவு கஷ்டப்பட்டுக் கட்டினேனே, எனக்கு என்ன பலன்?”</em> எனக் குழந்தை மனதில் பற்றோ பகையோ வளர்த்துக் கொள்வதே இல்லை! அடுத்த நொடியே புன்னகையோடு அடுத்த செயலுக்கு நகர்ந்துவிடுகிறது.<br>
+                        அதனால்தான் நம் தமிழ் மூதாதையர் <strong>“குழந்தையும் தெய்வமும் குணத்தால் ஒன்று”</strong> என்றார்கள் — செயல் முழுமையாக நடக்கும், ஆனால் <strong>பற்று (Attachment) &amp; அகந்தை (Ego) ஒருபோதும் மனதில் தங்காது!</strong>
+                    </p>
+                    <div class="activity-visual-box" style="border-color:rgba(139,92,246,0.45);">
+                        <div class="visual-caption">🎨 பட விளக்கம்: குழந்தையின் செயல் — 100% ஈடுபாடு, 0% பற்று (“குழந்தையும் தெய்வமும் குணத்தால் ஒன்று”)</div>
+                        <div class="diag-flow-row">
+                            <div class="diag-box" style="--db-color:#f59e0b; background:rgba(245,158,11,0.12);">
+                                <div class="diag-emoji">👶🏰</div>
+                                <div class="diag-title" style="color:#f59e0b;">1. முழு ஈடுபாட்டுடன் செயல்</div>
+                                <div class="diag-sub">விளையாட்டு, மணல் வீடு, சிரிப்பு என அந்தக் கணத்தில் 100% கர்மம்!</div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#10b981; background:rgba(16,185,129,0.12);">
+                                <div class="diag-emoji">🌊🕊️</div>
+                                <div class="diag-title" style="color:#10b981;">2. பற்றற்ற விடுதலை</div>
+                                <div class="diag-sub">மணல் வீடு கலைந்தாலும் வருத்தமோ, “நான் செய்தேன்” என்ற பிடிப்போ இல்லை!</div>
+                            </div>
+                            <div class="diag-arrow">➔</div>
+                            <div class="diag-box" style="--db-color:#8b5cf6; background:rgba(139,92,246,0.15);">
+                                <div class="diag-emoji">✨🙏</div>
+                                <div class="diag-title" style="color:#8b5cf6;">3. குழந்தையும் தெய்வமும் ஒன்று</div>
+                                <div class="diag-sub">அதே குழந்தை உள்ளத்தோடு செயலாற்றுவதே <strong>உண்மையான நிஷ்காம்ய கர்ம யோகம்!</strong></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="activity-takeaway-box" style="border-color:#8b5cf6;">
+                        <span class="takeaway-label" style="background:#8b5cf6;">📌 குழந்தை உதாரணச் சுருக்கம் (Takeaway)</span><br>
+                        குழந்தையைப் போல <strong>செயலை முழு மனதோடு செய்துவிட்டு, பலன் மீதான பற்றை உடனே விட்டுவிடப் பழகினால்</strong> நாமும் தெய்வ குணமான <strong>நிஷ்காம்ய நிலையை</strong> அடைவோம்!
+                    </div>
+                </div>
+
                 <!-- ACTIVITY 6A (MOVED FROM OLD ACTIVITY 1.2): WHY WE ALONE IS NOT CORRECT -->
                 <div class="activity-card-large act-theme-amber" id="activity-6-1">
                     <div class="activity-header">
@@ -2729,10 +2772,11 @@ def build_html(rishis, printable_mode=False, base_prefix=""):
                             </p>
                         </div>
                         <div class="one-pager-box" style="border-left:4px solid #8b5cf6;">
-                            <h4>2. நிஷ்காம்யம் &amp; “நான் தனியாக முடியாது” (16-இணைப்பு உண்மை)</h4>
+                            <h4>2. நிஷ்காம்யம்: குழந்தையும் தெய்வமும் குணத்தால் ஒன்று + 16-இணைப்பு உண்மை</h4>
                             <p>
-                                • <strong>ஒரு பிடி சோற்றிற்குக் கூட</strong> மண், மழை, உழவர், உப்பு என 16 இணைப்புகள் தேவை — <strong>“நான் மட்டுமே” என்பது மாயை!</strong><br>
-                                • <strong>தீர்வு:</strong> கடமையை 100% தூய நோக்கோடு செய்; <em>“நான் &amp; எனது”</em> பலனை ஈஸ்வரனிடம் அர்ப்பணி!
+                                • <strong>ஒரு பிடி சோற்றிற்குக் கூட</strong> 16 இணைப்புகள் தேவை — <strong>“நான் மட்டுமே” என்பது மாயை!</strong><br>
+                                • <strong>குழந்தை உதாரணம்:</strong> குழந்தை எல்லாச் செயல்களையும் 100% செய்யும்; ஆனால் பற்றே கொள்ளாது — <em>“குழந்தையும் தெய்வமும் குணத்தால் ஒன்று!”</em><br>
+                                • <strong>தீர்வு:</strong> கடமையை 100% தூய நோக்கோடு செய்; பலனை ஈஸ்வரனிடம் அர்ப்பணி!
                             </p>
                         </div>
                     </div>
